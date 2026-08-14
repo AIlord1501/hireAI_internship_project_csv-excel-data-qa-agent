@@ -46,18 +46,22 @@ st.markdown("""
     }
 
     .app-header {
-        background: linear-gradient(135deg, rgba(31, 38, 135, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%);
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        border-radius: 12px;
-        padding: 1.5rem 2rem;
-        margin-bottom: 1.5rem;
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(6, 182, 212, 0.03) 100%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
     }
 
     .main-title {
-        font-size: 2.2rem;
+        font-size: 2.3rem;
         font-weight: 800;
-        margin-bottom: 0.3rem;
+        margin-bottom: 0.4rem;
         color: #F8FAFC;
+        background: linear-gradient(90deg, #FFFFFF 0%, #CBD5E1 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
     }
 
     .subtitle {
@@ -70,82 +74,125 @@ st.markdown("""
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        background: rgba(34, 197, 94, 0.12);
-        color: #4ADE80;
-        border: 1px solid rgba(34, 197, 94, 0.28);
-        padding: 4px 12px;
+        background: rgba(16, 185, 129, 0.12);
+        color: #34D399;
+        border: 1px solid rgba(16, 185, 129, 0.28);
+        padding: 5px 14px;
         border-radius: 20px;
         font-size: 0.85rem;
         font-weight: 600;
+        box-shadow: 0 2px 10px rgba(16, 185, 129, 0.1);
     }
 
     .metric-card {
-        background: #181B22;
-        border-radius: 8px;
-        border: 1px solid #282D37;
-        padding: 0.9rem;
+        background: rgba(30, 41, 59, 0.45);
+        backdrop-filter: blur(8px);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 1.1rem;
         text-align: center;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    
+    .metric-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(99, 102, 241, 0.35);
+        box-shadow: 0 6px 20px rgba(99, 102, 241, 0.08);
     }
 
     .metric-label {
         font-size: 0.78rem;
         color: #94A3B8;
         text-transform: uppercase;
-        letter-spacing: 0.5px;
-        margin-bottom: 0.25rem;
+        letter-spacing: 0.8px;
+        margin-bottom: 0.35rem;
+        font-weight: 600;
     }
 
     .metric-val {
-        font-size: 1.35rem;
+        font-size: 1.45rem;
         font-weight: 700;
-        color: #F1F5F9;
+        color: #F8FAFC;
         word-break: break-word;
     }
 
-    /* Visually prominent Answer Container */
+    /* Visually prominent glowing Answer Container */
     .answer-container {
-        background: rgba(99, 102, 241, 0.08);
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.07) 0%, rgba(6, 182, 212, 0.03) 100%);
         border-left: 5px solid #6366F1;
-        border-radius: 8px;
-        padding: 1.4rem 1.6rem;
-        margin: 1.2rem 0;
+        border-right: 1px solid rgba(99, 102, 241, 0.12);
+        border-top: 1px solid rgba(99, 102, 241, 0.12);
+        border-bottom: 1px solid rgba(99, 102, 241, 0.12);
+        border-radius: 12px;
+        padding: 1.8rem;
+        margin: 1.5rem 0;
+        box-shadow: 0 4px 24px rgba(99, 102, 241, 0.1);
     }
     
     .answer-header {
         font-size: 0.82rem;
         text-transform: uppercase;
-        letter-spacing: 0.8px;
+        letter-spacing: 1px;
         color: #818CF8;
         font-weight: 700;
-        margin-bottom: 0.4rem;
+        margin-bottom: 0.5rem;
     }
     
     .answer-text {
-        font-size: 1.35rem;
+        font-size: 1.38rem;
         font-weight: 700;
         color: #FFFFFF;
         line-height: 1.45;
     }
 
     .section-title {
-        font-size: 0.9rem;
+        font-size: 0.92rem;
         text-transform: uppercase;
-        letter-spacing: 0.6px;
+        letter-spacing: 0.8px;
         color: #94A3B8;
         font-weight: 700;
-        margin-top: 1.4rem;
-        margin-bottom: 0.4rem;
+        margin-top: 1.6rem;
+        margin-bottom: 0.6rem;
+        border-left: 3px solid rgba(255, 255, 255, 0.15);
+        padding-left: 8px;
     }
 
     .anti-hallucination-card {
-        background: #13171F;
-        border: 1px solid #232936;
-        border-radius: 6px;
-        padding: 0.75rem 1rem;
+        background: rgba(30, 41, 59, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 8px;
+        padding: 0.9rem 1.1rem;
         font-size: 0.82rem;
-        color: #8C96A8;
-        line-height: 1.4;
-        margin-top: 1.4rem;
+        color: #94A3B8;
+        line-height: 1.45;
+        margin-top: 1.5rem;
+    }
+
+    /* Custom cards for Data Quality issues */
+    .dq-issue-card {
+        padding: 0.85rem 1.1rem;
+        border-radius: 10px;
+        margin-bottom: 0.65rem;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .dq-critical {
+        background: rgba(244, 63, 94, 0.04);
+        border-left: 4px solid #F43F5E;
+    }
+    
+    .dq-warning {
+        background: rgba(245, 158, 11, 0.04);
+        border-left: 4px solid #F59E0B;
+    }
+    
+    .dq-info {
+        background: rgba(99, 102, 241, 0.04);
+        border-left: 4px solid #6366F1;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -196,6 +243,7 @@ uploaded_file = st.file_uploader(
 def reset_qa_state():
     st.session_state.question = ""
     st.session_state.answer_result = None
+    st.session_state.clarification_state = None
 
 def reset_all_dataset_state():
     st.session_state.dataframe = None
@@ -300,6 +348,37 @@ if st.session_state.profile is not None and st.session_state.dataframe is not No
     with m4:
         st.markdown(f'<div class="metric-card"><div class="metric-label">Numeric Columns</div><div class="metric-val">{len(profile.numeric_columns)}</div></div>', unsafe_allow_html=True)
 
+    # Data Quality Section (Sprint 19)
+    if profile.data_quality is not None:
+        report = profile.data_quality
+        num_issues = len(report.issues)
+        
+        st.write("")
+        st.markdown("<div class='section-title'>Data Quality</div>", unsafe_allow_html=True)
+        if num_issues == 0:
+            st.success("✓ No major data quality issues detected.")
+        else:
+            severity_emoji = "⚠" if report.overall_status == "WARNING" else "🚨"
+            status_text = f"{severity_emoji} {num_issues} data quality issue{'s' if num_issues > 1 else ''} detected."
+            
+            with st.expander(status_text, expanded=False):
+                for issue in report.issues:
+                    severity_class = "dq-critical" if issue.severity == "critical" else ("dq-warning" if issue.severity == "warning" else "dq-info")
+                    col_text = f"Column: <code>{issue.column}</code>" if issue.column else "Table-level"
+                    st.markdown(f"""
+                    <div class="dq-issue-card {severity_class}">
+                        <div style="font-weight: 700; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.8px; margin-top: 2px;">
+                            [{issue.severity}]
+                        </div>
+                        <div>
+                            <div style="font-weight: 600; font-size: 0.88rem; margin-bottom: 0.2rem; color: #F1F5F9;">
+                                {col_text}
+                            </div>
+                            <div style="font-size: 0.84rem; color: #94A3B8; line-height: 1.45;">{issue.message}</div>
+                        </div>
+                    </div>
+                    """, unsafe_allow_html=True)
+
     # 3. DATA PREVIEW (First 10 rows)
     st.write("")
     st.markdown("<div class='section-title'>Data Preview</div>", unsafe_allow_html=True)
@@ -358,12 +437,15 @@ if st.session_state.profile is not None and st.session_state.dataframe is not No
     if q_input != st.session_state.question:
         st.session_state.question = q_input
         st.session_state.answer_result = None
+        st.session_state.clarification_state = None
         st.rerun()
 
     run_btn = st.button("Run Analytics Pipeline", type="primary", use_container_width=False)
 
     # 8. LOADING STATES & EXECUTION
-    if run_btn and st.session_state.question:
+    should_run = run_btn or st.session_state.get("auto_run", False)
+    if should_run and st.session_state.question:
+        st.session_state.auto_run = False
         if not OPENAI_API_KEY and not OPENROUTER_API_KEY:
             st.session_state.answer_result = AnswerResult(
                 success=False,
@@ -374,6 +456,7 @@ if st.session_state.profile is not None and st.session_state.dataframe is not No
                 error="API_KEY_MISSING"
             )
         else:
+            st.session_state.clarification_state = None
             with st.status("Analyzing question...", expanded=True) as status_box:
                 def on_progress(stage_name: str):
                     status_box.write(f"✓ {stage_name}")
@@ -386,11 +469,47 @@ if st.session_state.profile is not None and st.session_state.dataframe is not No
                     profile,
                     progress_callback=on_progress
                 )
-                if answer_res.success:
-                    status_box.update(label="✓ Analysis complete", state="complete", expanded=False)
+                if answer_res.error == "NEEDS_CLARIFICATION":
+                    status_box.update(label="Ambiguity detected", state="complete", expanded=False)
+                    st.session_state.clarification_state = {
+                        "original_question": st.session_state.question,
+                        "clarification_question": answer_res.clarification_question,
+                        "suggested_options": answer_res.suggested_options
+                    }
+                    st.session_state.answer_result = None
+                elif answer_res.error == "UNSUPPORTED":
+                    status_box.update(label="Unsupported query", state="complete", expanded=False)
+                    st.session_state.answer_result = answer_res
                 else:
-                    status_box.update(label="Analysis could not complete", state="error", expanded=False)
-                st.session_state.answer_result = answer_res
+                    if answer_res.success:
+                        status_box.update(label="✓ Analysis complete", state="complete", expanded=False)
+                    else:
+                        status_box.update(label="Analysis could not complete", state="error", expanded=False)
+                    st.session_state.answer_result = answer_res
+
+    # 8.5 Ambiguity Clarification Block
+    if st.session_state.clarification_state is not None:
+        clar_state = st.session_state.clarification_state
+        st.warning("⚠️ Your question is ambiguous.")
+        st.write(f"**{clar_state['clarification_question']}**")
+        
+        options = clar_state.get("suggested_options", [])
+        cols = st.columns(len(options) if options else 1)
+        for idx, opt in enumerate(options):
+            with cols[idx % len(cols)]:
+                if st.button(opt, key=f"clarify_btn_{idx}", use_container_width=True):
+                    from src.agent.intent_analyzer import IntentAnalyzer
+                    with st.spinner("Formulating clarified question..."):
+                        analyzer = IntentAnalyzer()
+                        clarified_question = analyzer.formulate_clarified_question(
+                            clar_state["original_question"],
+                            clar_state["clarification_question"],
+                            opt
+                        )
+                    st.session_state.question = clarified_question
+                    st.session_state.clarification_state = None
+                    st.session_state.auto_run = True
+                    st.rerun()
 
     # 5. ANSWER PRESENTATION & 9. ERROR STATES
     if st.session_state.answer_result is not None:
@@ -401,6 +520,8 @@ if st.session_state.profile is not None and st.session_state.dataframe is not No
             err = ans_res.error
             if err == "API_KEY_MISSING":
                 user_err_msg = "AI analysis is not configured. Please configure the OpenAI API key."
+            elif err == "UNSUPPORTED":
+                user_err_msg = f"This type of analysis is not currently supported.\n\nExplanation: {ans_res.calculation_summary}"
             elif err in ("INSUFFICIENT_DATA", "NEEDS_CLARIFICATION"):
                 user_err_msg = "I couldn't answer that from the available columns."
             elif err in ("INVALID_CODE", "UNSAFE_CODE", "EXECUTION_FAILED"):

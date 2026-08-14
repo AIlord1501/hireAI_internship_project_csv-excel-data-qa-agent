@@ -7,7 +7,7 @@ import numpy as np
 from openai import OpenAI
 from pydantic import BaseModel
 from src.config import OPENROUTER_API_KEY, OPENROUTER_BASE_URL, OPENROUTER_MODEL
-from src.models import AnswerResult, AnalysisPlan, ExecutionResult, NormalizedResult
+from src.models import AnswerResult, AnalysisPlan, ExecutionResult, NormalizedResult, DataQualityReport, DataQualityIssue
 from src.agent.prompts import ANSWER_GENERATOR_SYSTEM_PROMPT, ANSWER_GENERATOR_USER_PROMPT_TEMPLATE
 
 logger = logging.getLogger("agent.answer_generator")
@@ -131,9 +131,22 @@ class AnswerGenerator:
         question: str,
         plan: AnalysisPlan,
         norm_res: NormalizedResult,
-        exec_res: ExecutionResult
+        exec_res: ExecutionResult,
+        data_quality: Optional[DataQualityReport] = None
     ) -> AnswerResult:
         """Translates execution outputs into structured natural explanations, with fallbacks."""
+        # Filter relevant data quality issues affecting the calculation
+        relevant_issues = []
+        if data_quality:
+            for issue in data_quality.issues:
+                if issue.column is None or (plan.columns_used and issue.column in plan.columns_used):
+                    relevant_issues.append(issue)
+                    
+        dq_context_str = ""
+        if relevant_issues:
+            dq_context_str = "Data Quality Warnings:\n"
+            for issue in relevant_issues:
+                dq_context_str += f"- {issue.message}\n"
         # 1. Edge check for empty/failed results
         if not exec_res.success:
             return AnswerResult(
@@ -160,6 +173,22 @@ class AnswerGenerator:
         # Collect allowed numeric truths from raw executor result
         allowed_nums = collect_numbers_from_obj(exec_res.result)
         
+        # Build quality note suffix
+        dq_note = ""
+        if relevant_issues:
+            notes = []
+            for issue in relevant_issues:
+                if issue.issue_type in ["missing_values", "high_null_percentage"]:
+                    notes.append(f"{issue.affected_rows} values in '{issue.column}' were missing and excluded from calculation.")
+                elif issue.issue_type == "duplicate_rows":
+                    notes.append(f"Calculation includes duplicate rows ({issue.percentage:.1%}).")
+                elif issue.issue_type == "invalid_dates":
+                    notes.append(f"Column '{issue.column}' contains {issue.affected_rows} invalid date values.")
+                elif issue.issue_type == "invalid_numeric":
+                    notes.append(f"Column '{issue.column}' contains {issue.affected_rows} invalid numeric values.")
+            if notes:
+                dq_note = " Note: " + " ".join(notes)
+        
         # 2. Try LLM Structured Answer generation
         if self.api_key:
             try:
@@ -181,7 +210,8 @@ class AnswerGenerator:
                     intent=plan.intent,
                     result_type=norm_res.result_type,
                     rows_processed=norm_res.row_count,
-                    raw_result_str=raw_result_str
+                    raw_result_str=raw_result_str,
+                    data_quality_context=dq_context_str
                 )
                 
                 response = client.beta.chat.completions.parse(
@@ -195,11 +225,14 @@ class AnswerGenerator:
                 
                 parsed_ans = response.choices[0].message.parsed
                 if parsed_ans is not None:
-                    # Grounding check: verify no hallucinated numbers
+                    # Grounding check on raw LLM answer (which should not contain ungrounded numbers)
                     if verify_numerical_grounding(parsed_ans.answer, allowed_nums):
+                        final_ans = parsed_ans.answer
+                        if dq_note and dq_note.strip() not in final_ans:
+                            final_ans += dq_note
                         return AnswerResult(
                             success=True,
-                            answer=parsed_ans.answer,
+                            answer=final_ans,
                             calculation_summary=parsed_ans.calculation_summary,
                             columns_used=plan.columns_used,
                             supporting_table=norm_res.table,
@@ -217,6 +250,9 @@ class AnswerGenerator:
                 
         # 3. Deterministic Fallback Trigger
         fallback_ans = generate_deterministic_fallback(question, norm_res)
+        if dq_note:
+            fallback_ans += dq_note
+                
         return AnswerResult(
             success=True,
             answer=fallback_ans,

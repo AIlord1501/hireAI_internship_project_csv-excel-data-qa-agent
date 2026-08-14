@@ -87,7 +87,7 @@ def test_orchestrator_planner_failure(mock_generate_plan, test_df, dummy_profile
 def test_orchestrator_validator_failure(mock_generate_plan, test_df, dummy_profile):
     # Mock a plan that generates dangerous/invalid code
     mock_plan = AnalysisPlan(
-        question="Show dir",
+        question="What is total revenue?",
         intent="List files",
         interpretation="Try to run shell command.",
         columns_used=[],
@@ -99,7 +99,7 @@ def test_orchestrator_validator_failure(mock_generate_plan, test_df, dummy_profi
     mock_generate_plan.return_value = mock_plan
     
     orch = Orchestrator()
-    res = orch.answer_question("Show dir", test_df, dummy_profile)
+    res = orch.answer_question("What is total revenue?", test_df, dummy_profile)
     
     assert not res.success
     assert res.error == "INVALID_CODE"

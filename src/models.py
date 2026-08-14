@@ -20,6 +20,20 @@ class ColumnProfile(BaseModel):
     date_min: Optional[str] = None
     date_max: Optional[str] = None
 
+class DataQualityIssue(BaseModel):
+    """Represents a single data quality warning."""
+    column: Optional[str] = None
+    issue_type: str
+    severity: str
+    affected_rows: int
+    percentage: float
+    message: str
+
+class DataQualityReport(BaseModel):
+    """Collection of data quality issues and overall status."""
+    issues: List[DataQualityIssue]
+    overall_status: str
+
 class DatasetProfile(BaseModel):
     """Profile of the entire dataset structure."""
     row_count: int
@@ -29,6 +43,8 @@ class DatasetProfile(BaseModel):
     numeric_columns: List[str]
     categorical_columns: List[str]
     summary: str
+    data_quality: Optional[DataQualityReport] = None
+
 
 class AnalysisPlan(BaseModel):
     """Structured conversion plan representing user intent."""
@@ -67,6 +83,14 @@ class NormalizedResult(BaseModel):
     display_text: str
     numeric_values: Optional[List[float]] = None
 
+class QuestionIntent(BaseModel):
+    """Structured classification of user question intent, ambiguity, and capabilities support."""
+    status: str  # READY, NEEDS_CLARIFICATION, UNSUPPORTED
+    interpretation: str
+    ambiguity_reason: Optional[str] = None
+    clarification_question: Optional[str] = None
+    suggested_options: List[str] = []
+
 class AnswerResult(BaseModel):
     """Final output response structure of the agent Q&A workflow."""
     success: bool
@@ -81,3 +105,6 @@ class AnswerResult(BaseModel):
     key_values: Optional[List[str]] = None
     caveats: Optional[List[str]] = None
     interpretation: Optional[str] = None
+    clarification_question: Optional[str] = None
+    suggested_options: Optional[List[str]] = None
+

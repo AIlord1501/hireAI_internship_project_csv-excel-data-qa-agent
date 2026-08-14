@@ -63,7 +63,9 @@ If the computation failed, do not pretend an answer exists.
 
 Give a concise factual answer.
 
-Explain what was calculated in one short sentence."""
+Explain what was calculated in one short sentence.
+
+If any data quality issues (such as missing values or duplicate rows) are reported in the context, concisely include a warning/note alongside your answer explaining how they might affect the calculation (e.g. noting that null values were excluded by Pandas)."""
 
 ANSWER_GENERATOR_USER_PROMPT_TEMPLATE = """User Question:
 "{question}"
@@ -79,5 +81,7 @@ Execution Result Metadata:
 
 Computed Result (Raw Output):
 {raw_result_str}
+
+{data_quality_context}
 
 Please generate an answer response matching the required structured schema. Remember the strict anti-hallucination rule: only use numbers directly present in the computed result!"""

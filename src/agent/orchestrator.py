@@ -7,6 +7,7 @@ from src.models import AnswerResult, DatasetProfile, AnalysisPlan, ExecutionResu
 from src.data.profiler import profile_dataframe
 from src.agent.planner import Planner
 from src.agent.answer_generator import AnswerGenerator
+from src.agent.intent_analyzer import IntentAnalyzer
 from src.execution.validator import validate_generated_code
 from src.execution.executor import execute_code
 from src.execution.normalizer import normalize_result
@@ -19,6 +20,7 @@ class Orchestrator:
     def __init__(self):
         self.planner = Planner()
         self.answer_gen = AnswerGenerator()
+        self.intent_analyzer = IntentAnalyzer()
 
     def answer_question(
         self,
@@ -63,6 +65,48 @@ class Orchestrator:
         # 3. Create/obtain DatasetProfile
         if profile is None:
             profile = profile_dataframe(dataframe)
+            
+        # 3.5 Intent Analysis (Sprint 18)
+        if progress_callback:
+            progress_callback("Analyzing question intent")
+            
+        try:
+            intent = self.intent_analyzer.analyze_intent(question, profile)
+        except Exception as e:
+            logger.error(f"Intent analysis failed: {str(e)}")
+            return AnswerResult(
+                success=False,
+                answer=f"Analysis failed: {str(e)}",
+                calculation_summary="Intent analysis failed to execute.",
+                columns_used=[],
+                computation_code="",
+                error="PLANNING_FAILED"
+            )
+            
+        if intent.status == "NEEDS_CLARIFICATION":
+            logger.info("Question requires clarification. Code: NEEDS_CLARIFICATION")
+            return AnswerResult(
+                success=False,
+                answer="Your question is ambiguous.",
+                calculation_summary=intent.ambiguity_reason or "Question is ambiguous.",
+                columns_used=[],
+                computation_code="",
+                error="NEEDS_CLARIFICATION",
+                interpretation=intent.interpretation,
+                clarification_question=intent.clarification_question,
+                suggested_options=intent.suggested_options
+            )
+        elif intent.status == "UNSUPPORTED":
+            logger.info("Question is unsupported. Code: UNSUPPORTED")
+            return AnswerResult(
+                success=False,
+                answer="This type of analysis is not currently supported.",
+                calculation_summary=intent.interpretation or "Question is not supported by the system.",
+                columns_used=[],
+                computation_code="",
+                error="UNSUPPORTED",
+                interpretation=intent.interpretation
+            )
             
         # 2. Planning computation
         if progress_callback:
@@ -167,4 +211,4 @@ class Orchestrator:
         exec_duration = (time.perf_counter() - start_time) * 1000.0
         logger.info(f"Question answered successfully. Duration: {exec_duration:.2f}ms")
         
-        return self.answer_gen.generate_explanation(question, plan, norm_res, exec_res)
+        return self.answer_gen.generate_explanation(question, plan, norm_res, exec_res, profile.data_quality)

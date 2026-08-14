@@ -17,3 +17,8 @@ def initialize_state():
         st.session_state["answer_result"] = None
     if "file_name" not in st.session_state:
         st.session_state["file_name"] = None
+    if "clarification_state" not in st.session_state:
+        st.session_state["clarification_state"] = None
+    if "auto_run" not in st.session_state:
+        st.session_state["auto_run"] = False
+

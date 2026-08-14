@@ -4,6 +4,7 @@ import pandas as pd
 import datetime
 from typing import Dict, Any, List, Tuple
 from src.models import DatasetProfile, ColumnProfile
+from src.data.quality import generate_data_quality_report
 
 def to_serializable(val: Any) -> Any:
     """Converts numpy or pandas types to native JSON-serializable Python types."""
@@ -175,6 +176,8 @@ def profile_dataframe(df: pd.DataFrame) -> DatasetProfile:
         f"{len(likely_date_cols)} date columns."
     )
     
+    dq_report = generate_data_quality_report(df, columns_profile)
+    
     return DatasetProfile(
         row_count=row_count,
         column_count=column_count,
@@ -182,5 +185,6 @@ def profile_dataframe(df: pd.DataFrame) -> DatasetProfile:
         date_columns=likely_date_cols,
         numeric_columns=numeric_cols,
         categorical_columns=categorical_cols,
-        summary=summary_text
+        summary=summary_text,
+        data_quality=dq_report
     )
