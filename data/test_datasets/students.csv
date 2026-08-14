@@ -1,0 +1,31 @@
+student_id,subject,marks,attendance
+S2001,Mathematics,51.5,71
+S2002,Physics,53.0,72
+S2003,Chemistry,54.5,73
+S2004,Biology,56.0,74
+S2005,Computer Science,57.5,75
+S2006,Mathematics,59.0,76
+S2007,Physics,60.5,77
+S2008,Chemistry,62.0,78
+S2009,Biology,63.5,79
+S2010,Computer Science,65.0,80
+S2011,Mathematics,66.5,81
+S2012,Physics,68.0,82
+S2013,Chemistry,69.5,83
+S2014,Biology,71.0,84
+S2015,Computer Science,72.5,85
+S2016,Mathematics,74.0,86
+S2017,Physics,75.5,87
+S2018,Chemistry,77.0,88
+S2019,Biology,78.5,89
+S2020,Computer Science,80.0,90
+S2021,Mathematics,81.5,91
+S2022,Physics,83.0,92
+S2023,Chemistry,84.5,93
+S2024,Biology,86.0,94
+S2025,Computer Science,87.5,95
+S2026,Mathematics,89.0,70
+S2027,Physics,90.5,71
+S2028,Chemistry,92.0,72
+S2029,Biology,93.5,73
+S2030,Computer Science,95.0,74

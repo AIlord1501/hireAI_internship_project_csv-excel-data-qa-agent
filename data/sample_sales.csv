@@ -1,0 +1,1001 @@
+date,region,country,product,category,salesperson,units_sold,revenue,cost,profit
+2025-01-01,East,France,Paper,Office Supplies,Frank,32,480.0,192.0,288.0
+2025-01-01,East,UK,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-01-01,East,Germany,Desk,Furniture,Frank,3,1050.0,600.0,450.0
+2025-01-02,North,USA,Paper,Office Supplies,Bob,32,480.0,192.0,288.0
+2025-01-02,South,Mexico,Smartphone,Electronics,Carlos,1,800.0,450.0,350.0
+2025-01-02,East,Germany,Desk,Furniture,Emily,1,350.0,200.0,150.0
+2025-01-03,North,USA,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-01-03,North,USA,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-01-03,West,Australia,Smartphone,Electronics,Grace,6,4800.0,2700.0,2100.0
+2025-01-04,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-01-04,South,Brazil,Chair,Furniture,Carlos,1,150.0,80.0,70.0
+2025-01-05,South,Mexico,Laptop,Electronics,Diana,3,3600.0,2100.0,1500.0
+2025-01-05,South,Mexico,Pens,Office Supplies,Carlos,14,70.0,28.0,42.0
+2025-01-05,South,Mexico,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-01-06,West,Japan,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-01-06,West,Japan,Bookshelf,Furniture,Grace,3,600.0,330.0,270.0
+2025-01-06,East,France,Bookshelf,Furniture,Emily,4,800.0,440.0,360.0
+2025-01-07,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-01-07,North,Canada,Bookshelf,Furniture,Bob,1,200.0,110.0,90.0
+2025-01-07,East,Germany,Smartphone,Electronics,Frank,3,2400.0,1350.0,1050.0
+2025-01-08,North,USA,Desk,Furniture,Alice,1,350.0,200.0,150.0
+2025-01-08,North,USA,Pens,Office Supplies,Bob,8,40.0,16.0,24.0
+2025-01-09,West,Australia,Bookshelf,Furniture,Grace,4,800.0,440.0,360.0
+2025-01-09,East,UK,Pens,Office Supplies,Frank,33,165.0,66.0,99.0
+2025-01-09,South,Brazil,Binder,Office Supplies,Carlos,52,624.0,260.0,364.0
+2025-01-10,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-01-10,South,Mexico,Smartphone,Electronics,Diana,4,3200.0,1800.0,1400.0
+2025-01-10,West,Japan,Binder,Office Supplies,Grace,29,348.0,145.0,203.0
+2025-01-11,West,Japan,Smartphone,Electronics,Henry,1,800.0,450.0,350.0
+2025-01-11,East,Germany,Binder,Office Supplies,Frank,16,192.0,80.0,112.0
+2025-01-11,North,Canada,Binder,Office Supplies,Alice,38,456.0,190.0,266.0
+2025-01-12,East,Germany,Binder,Office Supplies,Frank,33,396.0,165.0,231.0
+2025-01-12,West,Japan,Paper,Office Supplies,Grace,69,1035.0,414.0,621.0
+2025-01-13,South,Mexico,Pens,Office Supplies,Carlos,36,180.0,72.0,108.0
+2025-01-13,North,USA,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-01-13,East,France,Desk,Furniture,Frank,3,1050.0,600.0,450.0
+2025-01-14,South,Mexico,Laptop,Electronics,Diana,2,2400.0,1400.0,1000.0
+2025-01-14,West,Australia,Laptop,Electronics,Grace,4,4800.0,2800.0,2000.0
+2025-01-14,West,Australia,Chair,Furniture,Grace,4,600.0,320.0,280.0
+2025-01-15,North,USA,Binder,Office Supplies,Alice,32,384.0,160.0,224.0
+2025-01-15,East,France,Binder,Office Supplies,Emily,49,588.0,245.0,343.0
+2025-01-15,West,Japan,Smartphone,Electronics,Henry,2,1600.0,900.0,700.0
+2025-01-16,East,UK,Binder,Office Supplies,Emily,18,216.0,90.0,126.0
+2025-01-16,West,Australia,Chair,Furniture,Grace,4,600.0,320.0,280.0
+2025-01-17,East,Germany,Bookshelf,Furniture,Frank,2,400.0,220.0,180.0
+2025-01-17,West,Japan,Pens,Office Supplies,Grace,69,345.0,138.0,207.0
+2025-01-17,West,Australia,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-01-18,North,Canada,Binder,Office Supplies,Alice,48,576.0,240.0,336.0
+2025-01-18,South,Brazil,Binder,Office Supplies,Carlos,32,384.0,160.0,224.0
+2025-01-18,East,UK,Smartphone,Electronics,Emily,1,800.0,450.0,350.0
+2025-01-19,North,USA,Bookshelf,Furniture,Alice,4,800.0,440.0,360.0
+2025-01-19,North,Canada,Pens,Office Supplies,Bob,28,140.0,56.0,84.0
+2025-01-19,East,UK,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-01-20,North,Canada,Desk,Furniture,Alice,3,1050.0,600.0,450.0
+2025-01-20,North,Canada,Laptop,Electronics,Bob,2,2400.0,1400.0,1000.0
+2025-01-21,West,Australia,Tablet,Electronics,Grace,1,400.0,220.0,180.0
+2025-01-21,North,USA,Desk,Furniture,Bob,1,350.0,200.0,150.0
+2025-01-21,South,Brazil,Bookshelf,Furniture,Carlos,1,200.0,110.0,90.0
+2025-01-22,South,Brazil,Pens,Office Supplies,Carlos,44,220.0,88.0,132.0
+2025-01-22,South,Brazil,Chair,Furniture,Diana,3,450.0,240.0,210.0
+2025-01-22,North,USA,Desk,Furniture,Bob,1,350.0,200.0,150.0
+2025-01-23,North,Canada,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-01-23,North,USA,Desk,Furniture,Alice,1,350.0,200.0,150.0
+2025-01-23,West,Australia,Laptop,Electronics,Henry,4,4800.0,2800.0,2000.0
+2025-01-24,East,UK,Pens,Office Supplies,Frank,38,190.0,76.0,114.0
+2025-01-24,South,Brazil,Laptop,Electronics,Carlos,3,3600.0,2100.0,1500.0
+2025-01-25,North,Canada,Chair,Furniture,Alice,3,450.0,240.0,210.0
+2025-01-25,East,UK,Paper,Office Supplies,Frank,24,360.0,144.0,216.0
+2025-01-25,South,Mexico,Smartphone,Electronics,Diana,1,800.0,450.0,350.0
+2025-01-26,North,USA,Binder,Office Supplies,Alice,44,528.0,220.0,308.0
+2025-01-26,South,Mexico,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-01-26,East,Germany,Paper,Office Supplies,Frank,32,480.0,192.0,288.0
+2025-01-27,East,France,Binder,Office Supplies,Emily,46,552.0,230.0,322.0
+2025-01-27,West,Japan,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-01-27,East,France,Smartphone,Electronics,Frank,3,2400.0,1350.0,1050.0
+2025-01-28,East,France,Desk,Furniture,Frank,2,700.0,400.0,300.0
+2025-01-28,North,Canada,Binder,Office Supplies,Alice,64,768.0,320.0,448.0
+2025-01-29,South,Brazil,Binder,Office Supplies,Carlos,34,408.0,170.0,238.0
+2025-01-29,West,Australia,Desk,Furniture,Grace,4,1400.0,800.0,600.0
+2025-01-29,West,Australia,Chair,Furniture,Grace,4,600.0,320.0,280.0
+2025-01-30,East,Germany,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-01-30,South,Brazil,Paper,Office Supplies,Diana,34,510.0,204.0,306.0
+2025-01-30,West,Japan,Binder,Office Supplies,Henry,27,324.0,135.0,189.0
+2025-01-31,East,Germany,Pens,Office Supplies,Frank,29,145.0,58.0,87.0
+2025-01-31,West,Japan,Laptop,Electronics,Grace,1,1200.0,700.0,500.0
+2025-01-31,West,Japan,Smartphone,Electronics,Grace,6,4800.0,2700.0,2100.0
+2025-02-01,South,Mexico,Tablet,Electronics,Diana,1,400.0,220.0,180.0
+2025-02-01,West,Japan,Tablet,Electronics,Henry,3,1200.0,660.0,540.0
+2025-02-02,East,France,Desk,Furniture,Emily,4,1400.0,800.0,600.0
+2025-02-02,West,Australia,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-02-02,North,Canada,Binder,Office Supplies,Alice,21,252.0,105.0,147.0
+2025-02-03,West,Australia,Smartphone,Electronics,Grace,7,5600.0,3150.0,2450.0
+2025-02-03,South,Mexico,Chair,Furniture,Carlos,2,300.0,160.0,140.0
+2025-02-03,East,Germany,Paper,Office Supplies,Frank,29,435.0,174.0,261.0
+2025-02-04,South,Brazil,Binder,Office Supplies,Diana,35,420.0,175.0,245.0
+2025-02-04,South,Mexico,Smartphone,Electronics,Diana,2,1600.0,900.0,700.0
+2025-02-04,East,France,Tablet,Electronics,Emily,5,2000.0,1100.0,900.0
+2025-02-05,North,USA,Bookshelf,Furniture,Alice,1,200.0,110.0,90.0
+2025-02-05,West,Australia,Paper,Office Supplies,Henry,26,390.0,156.0,234.0
+2025-02-06,West,Australia,Bookshelf,Furniture,Henry,1,200.0,110.0,90.0
+2025-02-06,West,Australia,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-02-06,North,USA,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-02-07,North,USA,Tablet,Electronics,Bob,4,1600.0,880.0,720.0
+2025-02-07,North,USA,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-02-07,East,Germany,Laptop,Electronics,Emily,2,2400.0,1400.0,1000.0
+2025-02-08,North,Canada,Binder,Office Supplies,Alice,14,168.0,70.0,98.0
+2025-02-08,North,Canada,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-02-08,West,Australia,Paper,Office Supplies,Grace,49,735.0,294.0,441.0
+2025-02-09,North,Canada,Chair,Furniture,Alice,1,150.0,80.0,70.0
+2025-02-09,East,Germany,Chair,Furniture,Emily,2,300.0,160.0,140.0
+2025-02-10,North,Canada,Pens,Office Supplies,Bob,21,105.0,42.0,63.0
+2025-02-10,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-02-10,East,Germany,Binder,Office Supplies,Emily,26,312.0,130.0,182.0
+2025-02-11,West,Japan,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-02-11,West,Japan,Pens,Office Supplies,Henry,28,140.0,56.0,84.0
+2025-02-11,West,Australia,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-02-12,South,Brazil,Smartphone,Electronics,Carlos,6,4800.0,2700.0,2100.0
+2025-02-12,West,Japan,Bookshelf,Furniture,Grace,4,800.0,440.0,360.0
+2025-02-12,North,Canada,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-02-13,East,UK,Pens,Office Supplies,Frank,38,190.0,76.0,114.0
+2025-02-13,North,USA,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-02-14,East,France,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-02-14,South,Mexico,Smartphone,Electronics,Carlos,6,4800.0,2700.0,2100.0
+2025-02-14,North,USA,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-02-15,South,Brazil,Smartphone,Electronics,Diana,2,1600.0,900.0,700.0
+2025-02-15,West,Japan,Tablet,Electronics,Henry,3,1200.0,660.0,540.0
+2025-02-15,West,Australia,Pens,Office Supplies,Henry,22,110.0,44.0,66.0
+2025-02-16,North,Canada,Bookshelf,Furniture,Bob,2,400.0,220.0,180.0
+2025-02-16,East,Germany,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-02-17,South,Mexico,Tablet,Electronics,Diana,1,400.0,220.0,180.0
+2025-02-17,East,France,Binder,Office Supplies,Frank,15,180.0,75.0,105.0
+2025-02-17,East,UK,Binder,Office Supplies,Frank,21,252.0,105.0,147.0
+2025-02-18,West,Japan,Pens,Office Supplies,Grace,69,345.0,138.0,207.0
+2025-02-18,North,USA,Chair,Furniture,Alice,3,450.0,240.0,210.0
+2025-02-18,East,France,Binder,Office Supplies,Frank,40,480.0,200.0,280.0
+2025-02-19,West,Australia,Laptop,Electronics,Grace,4,4800.0,2800.0,2000.0
+2025-02-19,West,Japan,Pens,Office Supplies,Grace,34,170.0,68.0,102.0
+2025-02-19,North,USA,Tablet,Electronics,Bob,4,1600.0,880.0,720.0
+2025-02-20,North,USA,Desk,Furniture,Alice,1,350.0,200.0,150.0
+2025-02-20,North,USA,Paper,Office Supplies,Bob,27,405.0,162.0,243.0
+2025-02-21,East,Germany,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-02-21,East,UK,Desk,Furniture,Emily,4,1400.0,800.0,600.0
+2025-02-21,West,Australia,Pens,Office Supplies,Grace,46,230.0,92.0,138.0
+2025-02-22,West,Australia,Laptop,Electronics,Grace,3,3600.0,2100.0,1500.0
+2025-02-22,South,Mexico,Chair,Furniture,Carlos,1,150.0,80.0,70.0
+2025-02-22,East,Germany,Chair,Furniture,Emily,1,150.0,80.0,70.0
+2025-02-23,South,Mexico,Chair,Furniture,Diana,3,450.0,240.0,210.0
+2025-02-23,North,Canada,Binder,Office Supplies,Bob,23,276.0,115.0,161.0
+2025-02-23,West,Japan,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-02-24,South,Mexico,Tablet,Electronics,Diana,4,1600.0,880.0,720.0
+2025-02-24,East,France,Chair,Furniture,Frank,1,150.0,80.0,70.0
+2025-02-25,South,Mexico,Pens,Office Supplies,Carlos,38,190.0,76.0,114.0
+2025-02-25,West,Japan,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-02-25,North,Canada,Pens,Office Supplies,Bob,10,50.0,20.0,30.0
+2025-02-26,North,USA,Bookshelf,Furniture,Bob,2,400.0,220.0,180.0
+2025-02-26,North,USA,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-02-26,North,Canada,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-02-27,North,Canada,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-02-27,West,Australia,Smartphone,Electronics,Henry,2,1600.0,900.0,700.0
+2025-02-27,South,Mexico,Binder,Office Supplies,Carlos,39,468.0,195.0,273.0
+2025-02-28,North,Canada,Laptop,Electronics,Alice,6,7200.0,4200.0,3000.0
+2025-02-28,West,Japan,Pens,Office Supplies,Grace,42,210.0,84.0,126.0
+2025-03-01,West,Australia,Paper,Office Supplies,Grace,25,375.0,150.0,225.0
+2025-03-01,South,Brazil,Chair,Furniture,Diana,2,300.0,160.0,140.0
+2025-03-01,South,Mexico,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-03-02,South,Mexico,Bookshelf,Furniture,Diana,2,400.0,220.0,180.0
+2025-03-02,South,Mexico,Desk,Furniture,Carlos,2,700.0,400.0,300.0
+2025-03-02,East,France,Smartphone,Electronics,Emily,2,1600.0,900.0,700.0
+2025-03-03,West,Japan,Binder,Office Supplies,Grace,59,708.0,295.0,413.0
+2025-03-03,South,Mexico,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-03-03,East,UK,Smartphone,Electronics,Emily,1,800.0,450.0,350.0
+2025-03-04,West,Australia,Desk,Furniture,Grace,1,350.0,200.0,150.0
+2025-03-04,North,USA,Chair,Furniture,Alice,3,450.0,240.0,210.0
+2025-03-05,West,Australia,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-03-05,East,France,Desk,Furniture,Frank,3,1050.0,600.0,450.0
+2025-03-05,West,Australia,Paper,Office Supplies,Grace,64,960.0,384.0,576.0
+2025-03-06,East,Germany,Pens,Office Supplies,Emily,15,75.0,30.0,45.0
+2025-03-06,South,Mexico,Tablet,Electronics,Diana,4,1600.0,880.0,720.0
+2025-03-06,East,France,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-03-07,South,Brazil,Pens,Office Supplies,Diana,19,95.0,38.0,57.0
+2025-03-07,South,Brazil,Laptop,Electronics,Diana,4,4800.0,2800.0,2000.0
+2025-03-07,North,USA,Paper,Office Supplies,Bob,36,540.0,216.0,324.0
+2025-03-08,East,Germany,Binder,Office Supplies,Emily,51,612.0,255.0,357.0
+2025-03-08,West,Australia,Tablet,Electronics,Grace,3,1200.0,660.0,540.0
+2025-03-09,West,Japan,Smartphone,Electronics,Henry,2,1600.0,900.0,700.0
+2025-03-09,West,Japan,Binder,Office Supplies,Grace,20,240.0,100.0,140.0
+2025-03-09,East,France,Pens,Office Supplies,Emily,55,275.0,110.0,165.0
+2025-03-10,South,Brazil,Pens,Office Supplies,Carlos,28,140.0,56.0,84.0
+2025-03-10,South,Mexico,Binder,Office Supplies,Diana,39,468.0,195.0,273.0
+2025-03-10,North,Canada,Smartphone,Electronics,Bob,1,800.0,450.0,350.0
+2025-03-11,West,Japan,Pens,Office Supplies,Grace,25,125.0,50.0,75.0
+2025-03-11,West,Japan,Tablet,Electronics,Grace,4,1600.0,880.0,720.0
+2025-03-11,West,Australia,Tablet,Electronics,Grace,1,400.0,220.0,180.0
+2025-03-12,South,Mexico,Tablet,Electronics,Diana,4,1600.0,880.0,720.0
+2025-03-12,East,France,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-03-13,South,Mexico,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-03-13,South,Mexico,Pens,Office Supplies,Carlos,21,105.0,42.0,63.0
+2025-03-13,West,Australia,Smartphone,Electronics,Henry,4,3200.0,1800.0,1400.0
+2025-03-14,West,Australia,Smartphone,Electronics,Grace,6,4800.0,2700.0,2100.0
+2025-03-14,South,Mexico,Pens,Office Supplies,Carlos,55,275.0,110.0,165.0
+2025-03-14,West,Japan,Laptop,Electronics,Grace,4,4800.0,2800.0,2000.0
+2025-03-15,West,Japan,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-03-15,North,Canada,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-03-15,East,France,Bookshelf,Furniture,Emily,2,400.0,220.0,180.0
+2025-03-16,South,Brazil,Smartphone,Electronics,Diana,3,2400.0,1350.0,1050.0
+2025-03-16,East,France,Pens,Office Supplies,Emily,20,100.0,40.0,60.0
+2025-03-17,South,Brazil,Pens,Office Supplies,Carlos,17,85.0,34.0,51.0
+2025-03-17,South,Mexico,Desk,Furniture,Carlos,2,700.0,400.0,300.0
+2025-03-17,East,Germany,Bookshelf,Furniture,Frank,2,400.0,220.0,180.0
+2025-03-18,West,Australia,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-03-18,East,UK,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-03-18,South,Brazil,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-03-19,North,Canada,Pens,Office Supplies,Bob,38,190.0,76.0,114.0
+2025-03-19,West,Australia,Laptop,Electronics,Henry,3,3600.0,2100.0,1500.0
+2025-03-19,South,Mexico,Desk,Furniture,Carlos,2,700.0,400.0,300.0
+2025-03-20,North,Canada,Desk,Furniture,Alice,4,1400.0,800.0,600.0
+2025-03-20,South,Mexico,Bookshelf,Furniture,Carlos,2,400.0,220.0,180.0
+2025-03-21,North,Canada,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-03-21,East,Germany,Smartphone,Electronics,Emily,5,4000.0,2250.0,1750.0
+2025-03-21,North,Canada,Laptop,Electronics,Bob,4,4800.0,2800.0,2000.0
+2025-03-22,North,Canada,Paper,Office Supplies,Alice,60,900.0,360.0,540.0
+2025-03-22,North,USA,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-03-22,East,France,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-03-23,East,Germany,Pens,Office Supplies,Emily,35,175.0,70.0,105.0
+2025-03-23,North,Canada,Tablet,Electronics,Alice,4,1600.0,880.0,720.0
+2025-03-23,North,USA,Binder,Office Supplies,Bob,36,432.0,180.0,252.0
+2025-03-24,North,USA,Tablet,Electronics,Bob,1,400.0,220.0,180.0
+2025-03-24,West,Japan,Laptop,Electronics,Grace,1,1200.0,700.0,500.0
+2025-03-25,East,UK,Laptop,Electronics,Frank,2,2400.0,1400.0,1000.0
+2025-03-25,North,USA,Smartphone,Electronics,Bob,3,2400.0,1350.0,1050.0
+2025-03-25,West,Japan,Paper,Office Supplies,Henry,13,195.0,78.0,117.0
+2025-03-26,South,Brazil,Chair,Furniture,Diana,2,300.0,160.0,140.0
+2025-03-26,North,USA,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-03-26,North,Canada,Binder,Office Supplies,Bob,20,240.0,100.0,140.0
+2025-03-27,South,Brazil,Paper,Office Supplies,Carlos,16,240.0,96.0,144.0
+2025-03-27,East,UK,Smartphone,Electronics,Emily,6,4800.0,2700.0,2100.0
+2025-03-27,East,France,Pens,Office Supplies,Emily,48,240.0,96.0,144.0
+2025-03-28,South,Brazil,Paper,Office Supplies,Carlos,44,660.0,264.0,396.0
+2025-03-28,West,Australia,Smartphone,Electronics,Henry,1,800.0,450.0,350.0
+2025-03-29,North,USA,Chair,Furniture,Alice,1,150.0,80.0,70.0
+2025-03-29,North,Canada,Desk,Furniture,Bob,1,350.0,200.0,150.0
+2025-03-29,East,Germany,Tablet,Electronics,Emily,5,2000.0,1100.0,900.0
+2025-03-30,South,Brazil,Binder,Office Supplies,Carlos,53,636.0,265.0,371.0
+2025-03-30,North,Canada,Bookshelf,Furniture,Alice,4,800.0,440.0,360.0
+2025-03-30,North,Canada,Binder,Office Supplies,Bob,26,312.0,130.0,182.0
+2025-03-31,North,Canada,Smartphone,Electronics,Alice,1,800.0,450.0,350.0
+2025-03-31,North,Canada,Tablet,Electronics,Alice,6,2400.0,1320.0,1080.0
+2025-03-31,East,Germany,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-04-01,South,Brazil,Laptop,Electronics,Carlos,1,1200.0,700.0,500.0
+2025-04-01,South,Mexico,Tablet,Electronics,Diana,2,800.0,440.0,360.0
+2025-04-02,East,France,Chair,Furniture,Frank,2,300.0,160.0,140.0
+2025-04-02,East,UK,Bookshelf,Furniture,Emily,1,200.0,110.0,90.0
+2025-04-02,South,Brazil,Laptop,Electronics,Diana,2,2400.0,1400.0,1000.0
+2025-04-03,East,France,Paper,Office Supplies,Frank,43,645.0,258.0,387.0
+2025-04-03,East,UK,Paper,Office Supplies,Emily,27,405.0,162.0,243.0
+2025-04-03,East,Germany,Pens,Office Supplies,Frank,29,145.0,58.0,87.0
+2025-04-04,North,USA,Tablet,Electronics,Bob,5,2000.0,1100.0,900.0
+2025-04-04,South,Mexico,Laptop,Electronics,Diana,5,6000.0,3500.0,2500.0
+2025-04-05,East,UK,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-04-05,East,Germany,Chair,Furniture,Emily,3,450.0,240.0,210.0
+2025-04-05,West,Australia,Binder,Office Supplies,Grace,70,840.0,350.0,490.0
+2025-04-06,East,France,Chair,Furniture,Emily,3,450.0,240.0,210.0
+2025-04-06,South,Brazil,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-04-06,West,Japan,Binder,Office Supplies,Henry,12,144.0,60.0,84.0
+2025-04-07,East,Germany,Paper,Office Supplies,Frank,28,420.0,168.0,252.0
+2025-04-07,West,Japan,Binder,Office Supplies,Henry,36,432.0,180.0,252.0
+2025-04-07,West,Australia,Pens,Office Supplies,Grace,36,180.0,72.0,108.0
+2025-04-08,East,Germany,Chair,Furniture,Emily,3,450.0,240.0,210.0
+2025-04-08,North,USA,Tablet,Electronics,Bob,5,2000.0,1100.0,900.0
+2025-04-09,North,Canada,Smartphone,Electronics,Alice,9,7200.0,4050.0,3150.0
+2025-04-09,East,France,Bookshelf,Furniture,Frank,2,400.0,220.0,180.0
+2025-04-09,South,Mexico,Laptop,Electronics,Diana,3,3600.0,2100.0,1500.0
+2025-04-10,West,Japan,Laptop,Electronics,Henry,2,2400.0,1400.0,1000.0
+2025-04-10,West,Japan,Tablet,Electronics,Grace,2,800.0,440.0,360.0
+2025-04-10,West,Australia,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-04-11,North,Canada,Binder,Office Supplies,Bob,32,384.0,160.0,224.0
+2025-04-11,North,USA,Paper,Office Supplies,Alice,89,1335.0,534.0,801.0
+2025-04-11,North,Canada,Pens,Office Supplies,Alice,40,200.0,80.0,120.0
+2025-04-12,South,Mexico,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-04-12,South,Mexico,Paper,Office Supplies,Diana,26,390.0,156.0,234.0
+2025-04-13,South,Mexico,Smartphone,Electronics,Diana,4,3200.0,1800.0,1400.0
+2025-04-13,East,UK,Chair,Furniture,Emily,1,150.0,80.0,70.0
+2025-04-13,North,USA,Pens,Office Supplies,Bob,27,135.0,54.0,81.0
+2025-04-14,East,UK,Tablet,Electronics,Emily,1,400.0,220.0,180.0
+2025-04-14,South,Mexico,Chair,Furniture,Diana,3,450.0,240.0,210.0
+2025-04-14,North,USA,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-04-15,West,Australia,Pens,Office Supplies,Grace,27,135.0,54.0,81.0
+2025-04-15,South,Mexico,Paper,Office Supplies,Carlos,52,780.0,312.0,468.0
+2025-04-15,West,Japan,Paper,Office Supplies,Grace,29,435.0,174.0,261.0
+2025-04-16,South,Mexico,Smartphone,Electronics,Carlos,6,4800.0,2700.0,2100.0
+2025-04-16,East,Germany,Binder,Office Supplies,Frank,40,480.0,200.0,280.0
+2025-04-17,North,USA,Smartphone,Electronics,Bob,5,4000.0,2250.0,1750.0
+2025-04-17,North,Canada,Pens,Office Supplies,Bob,16,80.0,32.0,48.0
+2025-04-17,East,France,Chair,Furniture,Frank,1,150.0,80.0,70.0
+2025-04-18,North,USA,Pens,Office Supplies,Alice,74,370.0,148.0,222.0
+2025-04-18,South,Brazil,Paper,Office Supplies,Carlos,36,540.0,216.0,324.0
+2025-04-18,East,France,Smartphone,Electronics,Emily,7,5600.0,3150.0,2450.0
+2025-04-19,North,USA,Paper,Office Supplies,Bob,45,675.0,270.0,405.0
+2025-04-19,East,UK,Laptop,Electronics,Frank,5,6000.0,3500.0,2500.0
+2025-04-19,West,Japan,Paper,Office Supplies,Grace,27,405.0,162.0,243.0
+2025-04-20,West,Australia,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-04-20,West,Australia,Binder,Office Supplies,Henry,22,264.0,110.0,154.0
+2025-04-21,South,Mexico,Smartphone,Electronics,Carlos,4,3200.0,1800.0,1400.0
+2025-04-21,West,Australia,Bookshelf,Furniture,Henry,1,200.0,110.0,90.0
+2025-04-21,West,Australia,Bookshelf,Furniture,Grace,5,1000.0,550.0,450.0
+2025-04-22,North,USA,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-04-22,North,USA,Laptop,Electronics,Alice,2,2400.0,1400.0,1000.0
+2025-04-22,South,Brazil,Paper,Office Supplies,Diana,31,465.0,186.0,279.0
+2025-04-23,East,Germany,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-04-23,East,UK,Tablet,Electronics,Frank,1,400.0,220.0,180.0
+2025-04-23,East,UK,Laptop,Electronics,Emily,3,3600.0,2100.0,1500.0
+2025-04-24,West,Japan,Laptop,Electronics,Henry,1,1200.0,700.0,500.0
+2025-04-24,West,Japan,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-04-25,West,Australia,Paper,Office Supplies,Henry,35,525.0,210.0,315.0
+2025-04-25,East,Germany,Laptop,Electronics,Frank,1,1200.0,700.0,500.0
+2025-04-25,South,Brazil,Tablet,Electronics,Carlos,4,1600.0,880.0,720.0
+2025-04-26,East,Germany,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-04-26,South,Mexico,Binder,Office Supplies,Carlos,53,636.0,265.0,371.0
+2025-04-26,North,USA,Pens,Office Supplies,Alice,47,235.0,94.0,141.0
+2025-04-27,East,France,Chair,Furniture,Emily,1,150.0,80.0,70.0
+2025-04-27,South,Brazil,Binder,Office Supplies,Diana,33,396.0,165.0,231.0
+2025-04-27,North,Canada,Desk,Furniture,Alice,4,1400.0,800.0,600.0
+2025-04-28,South,Mexico,Smartphone,Electronics,Diana,4,3200.0,1800.0,1400.0
+2025-04-28,North,Canada,Binder,Office Supplies,Alice,57,684.0,285.0,399.0
+2025-04-29,South,Mexico,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-04-29,North,Canada,Desk,Furniture,Bob,3,1050.0,600.0,450.0
+2025-04-29,West,Australia,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-04-30,North,Canada,Chair,Furniture,Bob,1,150.0,80.0,70.0
+2025-04-30,South,Brazil,Desk,Furniture,Carlos,1,350.0,200.0,150.0
+2025-04-30,West,Australia,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-05-01,South,Mexico,Desk,Furniture,Diana,3,1050.0,600.0,450.0
+2025-05-01,West,Australia,Smartphone,Electronics,Grace,5,4000.0,2250.0,1750.0
+2025-05-01,West,Japan,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-05-02,South,Mexico,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-05-02,West,Japan,Laptop,Electronics,Henry,2,2400.0,1400.0,1000.0
+2025-05-03,South,Mexico,Chair,Furniture,Carlos,4,600.0,320.0,280.0
+2025-05-03,East,France,Paper,Office Supplies,Emily,54,810.0,324.0,486.0
+2025-05-03,East,UK,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-05-04,East,Germany,Desk,Furniture,Emily,3,1050.0,600.0,450.0
+2025-05-04,West,Australia,Tablet,Electronics,Grace,8,3200.0,1760.0,1440.0
+2025-05-04,West,Australia,Binder,Office Supplies,Grace,26,312.0,130.0,182.0
+2025-05-05,East,Germany,Smartphone,Electronics,Emily,7,5600.0,3150.0,2450.0
+2025-05-05,South,Brazil,Laptop,Electronics,Diana,1,1200.0,700.0,500.0
+2025-05-05,North,USA,Binder,Office Supplies,Bob,52,624.0,260.0,364.0
+2025-05-06,West,Australia,Pens,Office Supplies,Henry,24,120.0,48.0,72.0
+2025-05-06,East,France,Binder,Office Supplies,Emily,31,372.0,155.0,217.0
+2025-05-07,South,Brazil,Pens,Office Supplies,Diana,22,110.0,44.0,66.0
+2025-05-07,North,Canada,Tablet,Electronics,Alice,6,2400.0,1320.0,1080.0
+2025-05-07,South,Brazil,Desk,Furniture,Carlos,4,1400.0,800.0,600.0
+2025-05-08,East,Germany,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-05-08,West,Japan,Paper,Office Supplies,Grace,27,405.0,162.0,243.0
+2025-05-08,East,Germany,Pens,Office Supplies,Frank,23,115.0,46.0,69.0
+2025-05-09,South,Mexico,Chair,Furniture,Carlos,1,150.0,80.0,70.0
+2025-05-09,South,Mexico,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-05-09,South,Brazil,Bookshelf,Furniture,Carlos,2,400.0,220.0,180.0
+2025-05-10,North,Canada,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-05-10,East,Germany,Smartphone,Electronics,Frank,4,3200.0,1800.0,1400.0
+2025-05-11,North,USA,Paper,Office Supplies,Bob,22,330.0,132.0,198.0
+2025-05-11,North,Canada,Smartphone,Electronics,Alice,8,6400.0,3600.0,2800.0
+2025-05-11,West,Australia,Smartphone,Electronics,Henry,4,3200.0,1800.0,1400.0
+2025-05-12,West,Japan,Paper,Office Supplies,Henry,36,540.0,216.0,324.0
+2025-05-12,East,Germany,Binder,Office Supplies,Frank,40,480.0,200.0,280.0
+2025-05-12,North,Canada,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-05-13,North,Canada,Tablet,Electronics,Bob,3,1200.0,660.0,540.0
+2025-05-13,West,Japan,Binder,Office Supplies,Henry,38,456.0,190.0,266.0
+2025-05-13,East,UK,Desk,Furniture,Frank,1,350.0,200.0,150.0
+2025-05-14,North,Canada,Bookshelf,Furniture,Bob,3,600.0,330.0,270.0
+2025-05-14,East,Germany,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-05-15,West,Australia,Smartphone,Electronics,Grace,5,4000.0,2250.0,1750.0
+2025-05-15,East,UK,Laptop,Electronics,Emily,7,8400.0,4900.0,3500.0
+2025-05-15,North,Canada,Desk,Furniture,Alice,6,2100.0,1200.0,900.0
+2025-05-16,East,France,Desk,Furniture,Emily,3,1050.0,600.0,450.0
+2025-05-16,West,Japan,Pens,Office Supplies,Grace,48,240.0,96.0,144.0
+2025-05-16,North,Canada,Paper,Office Supplies,Alice,41,615.0,246.0,369.0
+2025-05-17,South,Mexico,Desk,Furniture,Diana,1,350.0,200.0,150.0
+2025-05-17,South,Brazil,Paper,Office Supplies,Carlos,43,645.0,258.0,387.0
+2025-05-18,West,Japan,Smartphone,Electronics,Grace,6,4800.0,2700.0,2100.0
+2025-05-18,West,Japan,Smartphone,Electronics,Grace,8,6400.0,3600.0,2800.0
+2025-05-18,West,Australia,Binder,Office Supplies,Henry,32,384.0,160.0,224.0
+2025-05-19,South,Mexico,Tablet,Electronics,Diana,5,2000.0,1100.0,900.0
+2025-05-19,East,Germany,Desk,Furniture,Frank,2,700.0,400.0,300.0
+2025-05-19,South,Brazil,Pens,Office Supplies,Diana,17,85.0,34.0,51.0
+2025-05-20,North,USA,Paper,Office Supplies,Alice,30,450.0,180.0,270.0
+2025-05-20,North,USA,Chair,Furniture,Bob,3,450.0,240.0,210.0
+2025-05-20,East,France,Laptop,Electronics,Emily,5,6000.0,3500.0,2500.0
+2025-05-21,West,Australia,Laptop,Electronics,Grace,2,2400.0,1400.0,1000.0
+2025-05-21,North,USA,Binder,Office Supplies,Alice,64,768.0,320.0,448.0
+2025-05-22,West,Australia,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-05-22,South,Brazil,Binder,Office Supplies,Carlos,15,180.0,75.0,105.0
+2025-05-22,West,Japan,Laptop,Electronics,Grace,6,7200.0,4200.0,3000.0
+2025-05-23,West,Australia,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-05-23,East,France,Tablet,Electronics,Frank,4,1600.0,880.0,720.0
+2025-05-23,East,Germany,Bookshelf,Furniture,Emily,3,600.0,330.0,270.0
+2025-05-24,South,Mexico,Paper,Office Supplies,Diana,17,255.0,102.0,153.0
+2025-05-24,West,Australia,Paper,Office Supplies,Grace,36,540.0,216.0,324.0
+2025-05-24,East,UK,Tablet,Electronics,Emily,7,2800.0,1540.0,1260.0
+2025-05-25,North,USA,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-05-25,North,Canada,Bookshelf,Furniture,Alice,6,1200.0,660.0,540.0
+2025-05-26,East,UK,Desk,Furniture,Frank,2,700.0,400.0,300.0
+2025-05-26,East,Germany,Bookshelf,Furniture,Emily,1,200.0,110.0,90.0
+2025-05-26,North,USA,Smartphone,Electronics,Alice,2,1600.0,900.0,700.0
+2025-05-27,East,Germany,Binder,Office Supplies,Emily,62,744.0,310.0,434.0
+2025-05-27,East,UK,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-05-27,West,Japan,Pens,Office Supplies,Grace,51,255.0,102.0,153.0
+2025-05-28,South,Brazil,Smartphone,Electronics,Diana,1,800.0,450.0,350.0
+2025-05-28,East,Germany,Laptop,Electronics,Emily,3,3600.0,2100.0,1500.0
+2025-05-28,North,USA,Tablet,Electronics,Bob,3,1200.0,660.0,540.0
+2025-05-29,North,Canada,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-05-29,North,USA,Desk,Furniture,Bob,1,350.0,200.0,150.0
+2025-05-30,South,Brazil,Paper,Office Supplies,Carlos,56,840.0,336.0,504.0
+2025-05-30,East,Germany,Pens,Office Supplies,Emily,19,95.0,38.0,57.0
+2025-05-30,North,Canada,Chair,Furniture,Bob,3,450.0,240.0,210.0
+2025-05-31,North,USA,Laptop,Electronics,Alice,9,10800.0,6300.0,4500.0
+2025-05-31,West,Australia,Chair,Furniture,Grace,2,300.0,160.0,140.0
+2025-05-31,East,UK,Chair,Furniture,Frank,2,300.0,160.0,140.0
+2025-06-01,North,USA,Bookshelf,Furniture,Alice,6,1200.0,660.0,540.0
+2025-06-01,North,USA,Paper,Office Supplies,Bob,20,300.0,120.0,180.0
+2025-06-01,North,Canada,Pens,Office Supplies,Bob,31,155.0,62.0,93.0
+2025-06-02,East,Germany,Pens,Office Supplies,Frank,32,160.0,64.0,96.0
+2025-06-02,West,Australia,Paper,Office Supplies,Henry,32,480.0,192.0,288.0
+2025-06-03,West,Australia,Pens,Office Supplies,Henry,12,60.0,24.0,36.0
+2025-06-03,South,Mexico,Chair,Furniture,Diana,3,450.0,240.0,210.0
+2025-06-03,South,Mexico,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-06-04,South,Brazil,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-06-04,North,USA,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-06-04,North,USA,Laptop,Electronics,Bob,5,6000.0,3500.0,2500.0
+2025-06-05,North,USA,Smartphone,Electronics,Bob,1,800.0,450.0,350.0
+2025-06-05,South,Brazil,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-06-05,East,Germany,Tablet,Electronics,Emily,7,2800.0,1540.0,1260.0
+2025-06-06,South,Brazil,Tablet,Electronics,Carlos,5,2000.0,1100.0,900.0
+2025-06-06,East,Germany,Tablet,Electronics,Frank,5,2000.0,1100.0,900.0
+2025-06-07,South,Mexico,Pens,Office Supplies,Diana,14,70.0,28.0,42.0
+2025-06-07,North,USA,Smartphone,Electronics,Bob,6,4800.0,2700.0,2100.0
+2025-06-07,West,Australia,Bookshelf,Furniture,Grace,2,400.0,220.0,180.0
+2025-06-08,West,Australia,Smartphone,Electronics,Grace,3,2400.0,1350.0,1050.0
+2025-06-08,West,Australia,Bookshelf,Furniture,Grace,5,1000.0,550.0,450.0
+2025-06-08,North,USA,Laptop,Electronics,Bob,3,3600.0,2100.0,1500.0
+2025-06-09,East,France,Pens,Office Supplies,Frank,15,75.0,30.0,45.0
+2025-06-09,South,Mexico,Binder,Office Supplies,Diana,39,468.0,195.0,273.0
+2025-06-09,West,Australia,Laptop,Electronics,Henry,2,2400.0,1400.0,1000.0
+2025-06-10,West,Japan,Smartphone,Electronics,Henry,3,2400.0,1350.0,1050.0
+2025-06-10,North,USA,Desk,Furniture,Alice,2,700.0,400.0,300.0
+2025-06-11,North,USA,Bookshelf,Furniture,Bob,1,200.0,110.0,90.0
+2025-06-11,South,Mexico,Bookshelf,Furniture,Carlos,2,400.0,220.0,180.0
+2025-06-11,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-06-12,North,USA,Desk,Furniture,Bob,1,350.0,200.0,150.0
+2025-06-12,North,USA,Bookshelf,Furniture,Bob,3,600.0,330.0,270.0
+2025-06-12,North,USA,Laptop,Electronics,Alice,4,4800.0,2800.0,2000.0
+2025-06-13,North,Canada,Tablet,Electronics,Bob,6,2400.0,1320.0,1080.0
+2025-06-13,West,Australia,Desk,Furniture,Grace,3,1050.0,600.0,450.0
+2025-06-13,South,Mexico,Chair,Furniture,Carlos,1,150.0,80.0,70.0
+2025-06-14,South,Brazil,Bookshelf,Furniture,Carlos,1,200.0,110.0,90.0
+2025-06-14,South,Mexico,Desk,Furniture,Diana,3,1050.0,600.0,450.0
+2025-06-15,North,USA,Paper,Office Supplies,Bob,15,225.0,90.0,135.0
+2025-06-15,North,Canada,Pens,Office Supplies,Alice,83,415.0,166.0,249.0
+2025-06-15,North,USA,Smartphone,Electronics,Alice,2,1600.0,900.0,700.0
+2025-06-16,North,Canada,Desk,Furniture,Alice,4,1400.0,800.0,600.0
+2025-06-16,South,Brazil,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-06-16,West,Japan,Bookshelf,Furniture,Grace,5,1000.0,550.0,450.0
+2025-06-17,South,Brazil,Smartphone,Electronics,Carlos,6,4800.0,2700.0,2100.0
+2025-06-17,East,UK,Laptop,Electronics,Frank,4,4800.0,2800.0,2000.0
+2025-06-17,West,Australia,Pens,Office Supplies,Henry,40,200.0,80.0,120.0
+2025-06-18,North,Canada,Smartphone,Electronics,Alice,6,4800.0,2700.0,2100.0
+2025-06-18,East,France,Binder,Office Supplies,Frank,29,348.0,145.0,203.0
+2025-06-19,West,Australia,Paper,Office Supplies,Henry,28,420.0,168.0,252.0
+2025-06-19,West,Japan,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-06-19,East,France,Desk,Furniture,Emily,4,1400.0,800.0,600.0
+2025-06-20,South,Mexico,Chair,Furniture,Diana,1,150.0,80.0,70.0
+2025-06-20,East,Germany,Pens,Office Supplies,Frank,18,90.0,36.0,54.0
+2025-06-20,West,Australia,Paper,Office Supplies,Grace,73,1095.0,438.0,657.0
+2025-06-21,North,Canada,Chair,Furniture,Bob,3,450.0,240.0,210.0
+2025-06-21,North,USA,Laptop,Electronics,Alice,8,9600.0,5600.0,4000.0
+2025-06-21,North,Canada,Laptop,Electronics,Bob,1,1200.0,700.0,500.0
+2025-06-22,South,Brazil,Bookshelf,Furniture,Diana,2,400.0,220.0,180.0
+2025-06-22,East,UK,Binder,Office Supplies,Emily,24,288.0,120.0,168.0
+2025-06-23,East,UK,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-06-23,North,USA,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-06-23,East,France,Bookshelf,Furniture,Emily,1,200.0,110.0,90.0
+2025-06-24,West,Australia,Smartphone,Electronics,Henry,2,1600.0,900.0,700.0
+2025-06-24,East,France,Tablet,Electronics,Emily,5,2000.0,1100.0,900.0
+2025-06-24,West,Australia,Bookshelf,Furniture,Grace,2,400.0,220.0,180.0
+2025-06-25,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-06-25,West,Australia,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-06-25,South,Mexico,Tablet,Electronics,Diana,2,800.0,440.0,360.0
+2025-06-26,West,Australia,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-06-26,South,Mexico,Tablet,Electronics,Carlos,6,2400.0,1320.0,1080.0
+2025-06-27,West,Japan,Laptop,Electronics,Grace,3,3600.0,2100.0,1500.0
+2025-06-27,East,France,Smartphone,Electronics,Frank,5,4000.0,2250.0,1750.0
+2025-06-27,North,USA,Desk,Furniture,Alice,4,1400.0,800.0,600.0
+2025-06-28,East,UK,Laptop,Electronics,Emily,5,6000.0,3500.0,2500.0
+2025-06-28,East,UK,Paper,Office Supplies,Emily,50,750.0,300.0,450.0
+2025-06-28,North,Canada,Laptop,Electronics,Alice,2,2400.0,1400.0,1000.0
+2025-06-29,North,USA,Tablet,Electronics,Alice,2,800.0,440.0,360.0
+2025-06-29,South,Mexico,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-06-29,West,Japan,Binder,Office Supplies,Henry,40,480.0,200.0,280.0
+2025-06-30,West,Australia,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-06-30,North,Canada,Chair,Furniture,Bob,3,450.0,240.0,210.0
+2025-07-01,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-07-01,East,France,Smartphone,Electronics,Frank,4,3200.0,1800.0,1400.0
+2025-07-01,South,Mexico,Desk,Furniture,Carlos,4,1400.0,800.0,600.0
+2025-07-02,South,Mexico,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-07-02,North,USA,Tablet,Electronics,Alice,12,4800.0,2640.0,2160.0
+2025-07-02,West,Japan,Laptop,Electronics,Grace,8,9600.0,5600.0,4000.0
+2025-07-03,South,Mexico,Laptop,Electronics,Diana,5,6000.0,3500.0,2500.0
+2025-07-03,South,Mexico,Tablet,Electronics,Diana,2,800.0,440.0,360.0
+2025-07-04,East,UK,Smartphone,Electronics,Emily,3,2400.0,1350.0,1050.0
+2025-07-04,South,Brazil,Chair,Furniture,Diana,1,150.0,80.0,70.0
+2025-07-04,West,Japan,Binder,Office Supplies,Henry,11,132.0,55.0,77.0
+2025-07-05,West,Australia,Smartphone,Electronics,Henry,4,3200.0,1800.0,1400.0
+2025-07-05,East,UK,Paper,Office Supplies,Emily,67,1005.0,402.0,603.0
+2025-07-05,South,Mexico,Binder,Office Supplies,Diana,47,564.0,235.0,329.0
+2025-07-06,West,Australia,Laptop,Electronics,Henry,3,3600.0,2100.0,1500.0
+2025-07-06,West,Australia,Bookshelf,Furniture,Grace,3,600.0,330.0,270.0
+2025-07-06,South,Mexico,Binder,Office Supplies,Diana,23,276.0,115.0,161.0
+2025-07-07,East,France,Tablet,Electronics,Emily,7,2800.0,1540.0,1260.0
+2025-07-07,East,Germany,Paper,Office Supplies,Frank,31,465.0,186.0,279.0
+2025-07-08,West,Japan,Bookshelf,Furniture,Grace,3,600.0,330.0,270.0
+2025-07-08,West,Australia,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-07-08,West,Australia,Pens,Office Supplies,Henry,22,110.0,44.0,66.0
+2025-07-09,East,UK,Smartphone,Electronics,Emily,3,2400.0,1350.0,1050.0
+2025-07-09,North,USA,Binder,Office Supplies,Alice,79,948.0,395.0,553.0
+2025-07-09,South,Brazil,Paper,Office Supplies,Diana,29,435.0,174.0,261.0
+2025-07-10,West,Japan,Chair,Furniture,Grace,5,750.0,400.0,350.0
+2025-07-10,North,USA,Laptop,Electronics,Bob,3,3600.0,2100.0,1500.0
+2025-07-10,North,Canada,Chair,Furniture,Bob,3,450.0,240.0,210.0
+2025-07-11,North,Canada,Desk,Furniture,Bob,3,1050.0,600.0,450.0
+2025-07-11,East,UK,Tablet,Electronics,Frank,5,2000.0,1100.0,900.0
+2025-07-12,East,UK,Paper,Office Supplies,Emily,54,810.0,324.0,486.0
+2025-07-12,East,UK,Desk,Furniture,Frank,2,700.0,400.0,300.0
+2025-07-12,North,Canada,Binder,Office Supplies,Bob,26,312.0,130.0,182.0
+2025-07-13,East,UK,Chair,Furniture,Emily,1,150.0,80.0,70.0
+2025-07-13,East,France,Bookshelf,Furniture,Frank,2,400.0,220.0,180.0
+2025-07-13,North,USA,Bookshelf,Furniture,Alice,2,400.0,220.0,180.0
+2025-07-14,West,Japan,Bookshelf,Furniture,Henry,1,200.0,110.0,90.0
+2025-07-14,West,Japan,Binder,Office Supplies,Henry,25,300.0,125.0,175.0
+2025-07-14,East,Germany,Laptop,Electronics,Emily,7,8400.0,4900.0,3500.0
+2025-07-15,South,Mexico,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-07-15,North,USA,Smartphone,Electronics,Alice,7,5600.0,3150.0,2450.0
+2025-07-16,East,Germany,Chair,Furniture,Frank,1,150.0,80.0,70.0
+2025-07-16,West,Australia,Bookshelf,Furniture,Grace,2,400.0,220.0,180.0
+2025-07-16,West,Australia,Smartphone,Electronics,Grace,2,1600.0,900.0,700.0
+2025-07-17,South,Brazil,Smartphone,Electronics,Carlos,3,2400.0,1350.0,1050.0
+2025-07-17,East,UK,Smartphone,Electronics,Emily,4,3200.0,1800.0,1400.0
+2025-07-17,East,France,Binder,Office Supplies,Frank,35,420.0,175.0,245.0
+2025-07-18,South,Brazil,Paper,Office Supplies,Carlos,20,300.0,120.0,180.0
+2025-07-18,West,Japan,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-07-18,North,Canada,Smartphone,Electronics,Alice,5,4000.0,2250.0,1750.0
+2025-07-19,West,Australia,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-07-19,West,Australia,Laptop,Electronics,Henry,4,4800.0,2800.0,2000.0
+2025-07-20,West,Japan,Desk,Furniture,Grace,3,1050.0,600.0,450.0
+2025-07-20,West,Australia,Smartphone,Electronics,Grace,2,1600.0,900.0,700.0
+2025-07-20,South,Mexico,Laptop,Electronics,Carlos,7,8400.0,4900.0,3500.0
+2025-07-21,South,Mexico,Laptop,Electronics,Carlos,3,3600.0,2100.0,1500.0
+2025-07-21,North,USA,Smartphone,Electronics,Alice,2,1600.0,900.0,700.0
+2025-07-21,East,France,Binder,Office Supplies,Frank,38,456.0,190.0,266.0
+2025-07-22,South,Brazil,Desk,Furniture,Diana,1,350.0,200.0,150.0
+2025-07-22,South,Mexico,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-07-22,West,Australia,Binder,Office Supplies,Grace,73,876.0,365.0,511.0
+2025-07-23,West,Australia,Binder,Office Supplies,Grace,44,528.0,220.0,308.0
+2025-07-23,North,Canada,Smartphone,Electronics,Bob,5,4000.0,2250.0,1750.0
+2025-07-24,West,Australia,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-07-24,South,Brazil,Bookshelf,Furniture,Carlos,1,200.0,110.0,90.0
+2025-07-24,East,Germany,Tablet,Electronics,Frank,1,400.0,220.0,180.0
+2025-07-25,South,Brazil,Bookshelf,Furniture,Carlos,1,200.0,110.0,90.0
+2025-07-25,West,Japan,Tablet,Electronics,Henry,3,1200.0,660.0,540.0
+2025-07-25,East,UK,Tablet,Electronics,Frank,3,1200.0,660.0,540.0
+2025-07-26,West,Japan,Pens,Office Supplies,Grace,76,380.0,152.0,228.0
+2025-07-26,East,UK,Bookshelf,Furniture,Emily,4,800.0,440.0,360.0
+2025-07-26,North,USA,Chair,Furniture,Alice,5,750.0,400.0,350.0
+2025-07-27,South,Brazil,Laptop,Electronics,Diana,1,1200.0,700.0,500.0
+2025-07-27,South,Brazil,Laptop,Electronics,Diana,4,4800.0,2800.0,2000.0
+2025-07-28,East,UK,Smartphone,Electronics,Emily,3,2400.0,1350.0,1050.0
+2025-07-28,South,Brazil,Bookshelf,Furniture,Diana,2,400.0,220.0,180.0
+2025-07-28,West,Australia,Binder,Office Supplies,Henry,17,204.0,85.0,119.0
+2025-07-29,North,Canada,Pens,Office Supplies,Alice,25,125.0,50.0,75.0
+2025-07-29,North,Canada,Tablet,Electronics,Alice,10,4000.0,2200.0,1800.0
+2025-07-29,North,Canada,Bookshelf,Furniture,Bob,3,600.0,330.0,270.0
+2025-07-30,North,Canada,Bookshelf,Furniture,Alice,5,1000.0,550.0,450.0
+2025-07-30,West,Australia,Paper,Office Supplies,Henry,23,345.0,138.0,207.0
+2025-07-30,West,Japan,Desk,Furniture,Grace,3,1050.0,600.0,450.0
+2025-07-31,North,USA,Paper,Office Supplies,Bob,53,795.0,318.0,477.0
+2025-07-31,East,France,Desk,Furniture,Emily,4,1400.0,800.0,600.0
+2025-08-01,East,France,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-08-01,West,Australia,Chair,Furniture,Grace,2,300.0,160.0,140.0
+2025-08-01,West,Australia,Pens,Office Supplies,Grace,68,340.0,136.0,204.0
+2025-08-02,West,Japan,Tablet,Electronics,Grace,5,2000.0,1100.0,900.0
+2025-08-02,East,UK,Desk,Furniture,Frank,1,350.0,200.0,150.0
+2025-08-02,East,UK,Smartphone,Electronics,Frank,4,3200.0,1800.0,1400.0
+2025-08-03,South,Mexico,Tablet,Electronics,Diana,2,800.0,440.0,360.0
+2025-08-03,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-08-03,East,UK,Pens,Office Supplies,Emily,28,140.0,56.0,84.0
+2025-08-04,East,UK,Pens,Office Supplies,Frank,40,200.0,80.0,120.0
+2025-08-04,East,France,Pens,Office Supplies,Frank,37,185.0,74.0,111.0
+2025-08-05,West,Australia,Binder,Office Supplies,Henry,11,132.0,55.0,77.0
+2025-08-05,East,Germany,Laptop,Electronics,Frank,4,4800.0,2800.0,2000.0
+2025-08-05,West,Japan,Tablet,Electronics,Grace,6,2400.0,1320.0,1080.0
+2025-08-06,South,Mexico,Paper,Office Supplies,Carlos,67,1005.0,402.0,603.0
+2025-08-06,South,Mexico,Tablet,Electronics,Diana,1,400.0,220.0,180.0
+2025-08-06,South,Mexico,Binder,Office Supplies,Diana,44,528.0,220.0,308.0
+2025-08-07,North,USA,Bookshelf,Furniture,Alice,7,1400.0,770.0,630.0
+2025-08-07,South,Mexico,Desk,Furniture,Carlos,3,1050.0,600.0,450.0
+2025-08-07,East,Germany,Smartphone,Electronics,Frank,2,1600.0,900.0,700.0
+2025-08-08,East,Germany,Smartphone,Electronics,Frank,2,1600.0,900.0,700.0
+2025-08-08,North,Canada,Paper,Office Supplies,Bob,73,1095.0,438.0,657.0
+2025-08-09,East,France,Pens,Office Supplies,Frank,12,60.0,24.0,36.0
+2025-08-09,East,UK,Paper,Office Supplies,Frank,45,675.0,270.0,405.0
+2025-08-09,East,Germany,Laptop,Electronics,Frank,3,3600.0,2100.0,1500.0
+2025-08-10,East,Germany,Laptop,Electronics,Emily,6,7200.0,4200.0,3000.0
+2025-08-10,South,Brazil,Smartphone,Electronics,Carlos,1,800.0,450.0,350.0
+2025-08-10,North,Canada,Pens,Office Supplies,Alice,101,505.0,202.0,303.0
+2025-08-11,North,Canada,Tablet,Electronics,Alice,7,2800.0,1540.0,1260.0
+2025-08-11,North,USA,Tablet,Electronics,Alice,5,2000.0,1100.0,900.0
+2025-08-11,East,France,Pens,Office Supplies,Emily,67,335.0,134.0,201.0
+2025-08-12,West,Australia,Pens,Office Supplies,Henry,28,140.0,56.0,84.0
+2025-08-12,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-08-13,South,Mexico,Tablet,Electronics,Diana,3,1200.0,660.0,540.0
+2025-08-13,North,Canada,Smartphone,Electronics,Bob,5,4000.0,2250.0,1750.0
+2025-08-13,West,Australia,Smartphone,Electronics,Grace,5,4000.0,2250.0,1750.0
+2025-08-14,West,Japan,Laptop,Electronics,Henry,3,3600.0,2100.0,1500.0
+2025-08-14,North,USA,Tablet,Electronics,Bob,6,2400.0,1320.0,1080.0
+2025-08-14,West,Japan,Tablet,Electronics,Grace,8,3200.0,1760.0,1440.0
+2025-08-15,South,Mexico,Chair,Furniture,Diana,2,300.0,160.0,140.0
+2025-08-15,South,Mexico,Tablet,Electronics,Carlos,3,1200.0,660.0,540.0
+2025-08-15,North,USA,Pens,Office Supplies,Bob,74,370.0,148.0,222.0
+2025-08-16,South,Brazil,Laptop,Electronics,Carlos,4,4800.0,2800.0,2000.0
+2025-08-16,West,Australia,Chair,Furniture,Grace,5,750.0,400.0,350.0
+2025-08-17,East,UK,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-08-17,East,France,Smartphone,Electronics,Frank,3,2400.0,1350.0,1050.0
+2025-08-17,South,Mexico,Tablet,Electronics,Diana,5,2000.0,1100.0,900.0
+2025-08-18,South,Brazil,Smartphone,Electronics,Diana,2,1600.0,900.0,700.0
+2025-08-18,West,Japan,Tablet,Electronics,Henry,1,400.0,220.0,180.0
+2025-08-18,North,Canada,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-08-19,North,Canada,Paper,Office Supplies,Bob,70,1050.0,420.0,630.0
+2025-08-19,South,Mexico,Tablet,Electronics,Carlos,1,400.0,220.0,180.0
+2025-08-20,North,USA,Laptop,Electronics,Bob,6,7200.0,4200.0,3000.0
+2025-08-20,West,Japan,Pens,Office Supplies,Henry,32,160.0,64.0,96.0
+2025-08-20,East,France,Laptop,Electronics,Emily,1,1200.0,700.0,500.0
+2025-08-21,North,USA,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-08-21,South,Mexico,Desk,Furniture,Diana,2,700.0,400.0,300.0
+2025-08-21,South,Brazil,Binder,Office Supplies,Diana,14,168.0,70.0,98.0
+2025-08-22,West,Australia,Smartphone,Electronics,Henry,3,2400.0,1350.0,1050.0
+2025-08-22,South,Brazil,Binder,Office Supplies,Carlos,49,588.0,245.0,343.0
+2025-08-22,East,France,Desk,Furniture,Frank,3,1050.0,600.0,450.0
+2025-08-23,East,UK,Paper,Office Supplies,Frank,48,720.0,288.0,432.0
+2025-08-23,East,UK,Tablet,Electronics,Emily,7,2800.0,1540.0,1260.0
+2025-08-24,West,Japan,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-08-24,West,Australia,Tablet,Electronics,Grace,6,2400.0,1320.0,1080.0
+2025-08-24,West,Japan,Tablet,Electronics,Grace,3,1200.0,660.0,540.0
+2025-08-25,West,Japan,Pens,Office Supplies,Grace,60,300.0,120.0,180.0
+2025-08-25,North,USA,Bookshelf,Furniture,Bob,2,400.0,220.0,180.0
+2025-08-25,North,USA,Smartphone,Electronics,Bob,8,6400.0,3600.0,2800.0
+2025-08-26,West,Japan,Bookshelf,Furniture,Grace,3,600.0,330.0,270.0
+2025-08-26,West,Australia,Pens,Office Supplies,Henry,33,165.0,66.0,99.0
+2025-08-26,West,Japan,Tablet,Electronics,Grace,6,2400.0,1320.0,1080.0
+2025-08-27,North,Canada,Paper,Office Supplies,Alice,84,1260.0,504.0,756.0
+2025-08-27,West,Australia,Chair,Furniture,Grace,2,300.0,160.0,140.0
+2025-08-28,East,Germany,Bookshelf,Furniture,Frank,3,600.0,330.0,270.0
+2025-08-28,East,Germany,Pens,Office Supplies,Emily,46,230.0,92.0,138.0
+2025-08-28,West,Australia,Smartphone,Electronics,Henry,3,2400.0,1350.0,1050.0
+2025-08-29,North,Canada,Binder,Office Supplies,Alice,72,864.0,360.0,504.0
+2025-08-29,South,Mexico,Smartphone,Electronics,Diana,3,2400.0,1350.0,1050.0
+2025-08-29,East,UK,Pens,Office Supplies,Emily,51,255.0,102.0,153.0
+2025-08-30,South,Mexico,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-08-30,North,USA,Smartphone,Electronics,Alice,12,9600.0,5400.0,4200.0
+2025-08-30,East,France,Desk,Furniture,Emily,4,1400.0,800.0,600.0
+2025-08-31,North,Canada,Laptop,Electronics,Alice,10,12000.0,7000.0,5000.0
+2025-08-31,South,Brazil,Binder,Office Supplies,Diana,16,192.0,80.0,112.0
+2025-09-01,East,France,Smartphone,Electronics,Frank,3,2400.0,1350.0,1050.0
+2025-09-01,East,France,Smartphone,Electronics,Emily,3,2400.0,1350.0,1050.0
+2025-09-01,East,France,Laptop,Electronics,Emily,7,8400.0,4900.0,3500.0
+2025-09-02,North,USA,Laptop,Electronics,Bob,3,3600.0,2100.0,1500.0
+2025-09-02,West,Japan,Smartphone,Electronics,Grace,8,6400.0,3600.0,2800.0
+2025-09-02,North,USA,Paper,Office Supplies,Bob,64,960.0,384.0,576.0
+2025-09-03,West,Australia,Bookshelf,Furniture,Henry,3,600.0,330.0,270.0
+2025-09-03,South,Mexico,Laptop,Electronics,Diana,1,1200.0,700.0,500.0
+2025-09-03,South,Brazil,Bookshelf,Furniture,Diana,2,400.0,220.0,180.0
+2025-09-04,East,Germany,Tablet,Electronics,Frank,1,400.0,220.0,180.0
+2025-09-04,North,Canada,Binder,Office Supplies,Alice,84,1008.0,420.0,588.0
+2025-09-05,East,France,Smartphone,Electronics,Frank,4,3200.0,1800.0,1400.0
+2025-09-05,West,Australia,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-09-05,West,Japan,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-09-06,East,UK,Paper,Office Supplies,Emily,64,960.0,384.0,576.0
+2025-09-06,North,Canada,Chair,Furniture,Alice,5,750.0,400.0,350.0
+2025-09-06,West,Australia,Desk,Furniture,Grace,2,700.0,400.0,300.0
+2025-09-07,South,Mexico,Laptop,Electronics,Diana,5,6000.0,3500.0,2500.0
+2025-09-07,West,Australia,Smartphone,Electronics,Grace,6,4800.0,2700.0,2100.0
+2025-09-07,East,UK,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-09-08,East,UK,Laptop,Electronics,Emily,1,1200.0,700.0,500.0
+2025-09-08,West,Japan,Desk,Furniture,Henry,2,700.0,400.0,300.0
+2025-09-09,North,Canada,Tablet,Electronics,Alice,7,2800.0,1540.0,1260.0
+2025-09-09,East,UK,Binder,Office Supplies,Emily,46,552.0,230.0,322.0
+2025-09-09,South,Mexico,Pens,Office Supplies,Carlos,28,140.0,56.0,84.0
+2025-09-10,North,Canada,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-09-10,North,USA,Desk,Furniture,Alice,7,2450.0,1400.0,1050.0
+2025-09-10,North,Canada,Smartphone,Electronics,Bob,5,4000.0,2250.0,1750.0
+2025-09-11,South,Mexico,Bookshelf,Furniture,Carlos,3,600.0,330.0,270.0
+2025-09-11,East,France,Tablet,Electronics,Frank,1,400.0,220.0,180.0
+2025-09-11,South,Mexico,Binder,Office Supplies,Carlos,51,612.0,255.0,357.0
+2025-09-12,South,Brazil,Smartphone,Electronics,Carlos,5,4000.0,2250.0,1750.0
+2025-09-12,North,USA,Bookshelf,Furniture,Alice,7,1400.0,770.0,630.0
+2025-09-13,West,Australia,Laptop,Electronics,Henry,4,4800.0,2800.0,2000.0
+2025-09-13,West,Japan,Laptop,Electronics,Grace,5,6000.0,3500.0,2500.0
+2025-09-13,East,France,Smartphone,Electronics,Emily,1,800.0,450.0,350.0
+2025-09-14,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-09-14,West,Australia,Laptop,Electronics,Henry,2,2400.0,1400.0,1000.0
+2025-09-14,West,Japan,Laptop,Electronics,Grace,3,3600.0,2100.0,1500.0
+2025-09-15,North,USA,Pens,Office Supplies,Bob,49,245.0,98.0,147.0
+2025-09-15,North,USA,Laptop,Electronics,Alice,5,6000.0,3500.0,2500.0
+2025-09-15,South,Mexico,Binder,Office Supplies,Diana,14,168.0,70.0,98.0
+2025-09-16,West,Japan,Pens,Office Supplies,Grace,76,380.0,152.0,228.0
+2025-09-16,East,UK,Binder,Office Supplies,Frank,21,252.0,105.0,147.0
+2025-09-17,South,Mexico,Chair,Furniture,Carlos,3,450.0,240.0,210.0
+2025-09-17,South,Brazil,Laptop,Electronics,Carlos,5,6000.0,3500.0,2500.0
+2025-09-17,West,Japan,Binder,Office Supplies,Henry,17,204.0,85.0,119.0
+2025-09-18,South,Mexico,Pens,Office Supplies,Carlos,53,265.0,106.0,159.0
+2025-09-18,South,Mexico,Paper,Office Supplies,Carlos,31,465.0,186.0,279.0
+2025-09-18,South,Brazil,Pens,Office Supplies,Carlos,19,95.0,38.0,57.0
+2025-09-19,South,Mexico,Binder,Office Supplies,Diana,47,564.0,235.0,329.0
+2025-09-19,East,France,Pens,Office Supplies,Emily,26,130.0,52.0,78.0
+2025-09-19,South,Brazil,Desk,Furniture,Diana,3,1050.0,600.0,450.0
+2025-09-20,North,Canada,Tablet,Electronics,Bob,2,800.0,440.0,360.0
+2025-09-20,West,Japan,Chair,Furniture,Henry,2,300.0,160.0,140.0
+2025-09-21,South,Mexico,Binder,Office Supplies,Diana,22,264.0,110.0,154.0
+2025-09-21,West,Japan,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-09-21,East,UK,Paper,Office Supplies,Emily,72,1080.0,432.0,648.0
+2025-09-22,West,Australia,Desk,Furniture,Grace,3,1050.0,600.0,450.0
+2025-09-22,South,Brazil,Pens,Office Supplies,Diana,47,235.0,94.0,141.0
+2025-09-22,West,Japan,Binder,Office Supplies,Henry,10,120.0,50.0,70.0
+2025-09-23,East,France,Smartphone,Electronics,Frank,2,1600.0,900.0,700.0
+2025-09-23,West,Japan,Tablet,Electronics,Henry,4,1600.0,880.0,720.0
+2025-09-23,West,Japan,Binder,Office Supplies,Grace,42,504.0,210.0,294.0
+2025-09-24,West,Japan,Smartphone,Electronics,Grace,8,6400.0,3600.0,2800.0
+2025-09-24,East,UK,Laptop,Electronics,Frank,4,4800.0,2800.0,2000.0
+2025-09-25,South,Mexico,Laptop,Electronics,Diana,4,4800.0,2800.0,2000.0
+2025-09-25,North,USA,Paper,Office Supplies,Bob,32,480.0,192.0,288.0
+2025-09-25,North,USA,Paper,Office Supplies,Alice,37,555.0,222.0,333.0
+2025-09-26,West,Japan,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-09-26,East,France,Binder,Office Supplies,Frank,36,432.0,180.0,252.0
+2025-09-26,North,USA,Chair,Furniture,Bob,5,750.0,400.0,350.0
+2025-09-27,West,Japan,Laptop,Electronics,Grace,8,9600.0,5600.0,4000.0
+2025-09-27,North,Canada,Smartphone,Electronics,Alice,10,8000.0,4500.0,3500.0
+2025-09-27,West,Australia,Binder,Office Supplies,Henry,24,288.0,120.0,168.0
+2025-09-28,South,Mexico,Bookshelf,Furniture,Carlos,3,600.0,330.0,270.0
+2025-09-28,East,UK,Chair,Furniture,Emily,3,450.0,240.0,210.0
+2025-09-29,East,Germany,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-09-29,East,Germany,Laptop,Electronics,Frank,2,2400.0,1400.0,1000.0
+2025-09-29,East,UK,Laptop,Electronics,Frank,1,1200.0,700.0,500.0
+2025-09-30,East,UK,Binder,Office Supplies,Frank,34,408.0,170.0,238.0
+2025-09-30,East,Germany,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-09-30,East,Germany,Binder,Office Supplies,Frank,18,216.0,90.0,126.0
+2025-10-01,East,France,Chair,Furniture,Emily,2,300.0,160.0,140.0
+2025-10-01,West,Australia,Tablet,Electronics,Grace,9,3600.0,1980.0,1620.0
+2025-10-02,East,Germany,Pens,Office Supplies,Emily,45,225.0,90.0,135.0
+2025-10-02,West,Australia,Tablet,Electronics,Henry,2,800.0,440.0,360.0
+2025-10-02,West,Australia,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-10-03,West,Japan,Laptop,Electronics,Grace,7,8400.0,4900.0,3500.0
+2025-10-03,North,USA,Binder,Office Supplies,Bob,26,312.0,130.0,182.0
+2025-10-03,West,Japan,Binder,Office Supplies,Henry,40,480.0,200.0,280.0
+2025-10-04,West,Japan,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-10-04,East,France,Pens,Office Supplies,Frank,17,85.0,34.0,51.0
+2025-10-04,North,USA,Paper,Office Supplies,Bob,96,1440.0,576.0,864.0
+2025-10-05,North,USA,Chair,Furniture,Alice,11,1650.0,880.0,770.0
+2025-10-05,West,Australia,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-10-06,West,Australia,Chair,Furniture,Grace,4,600.0,320.0,280.0
+2025-10-06,East,France,Tablet,Electronics,Frank,4,1600.0,880.0,720.0
+2025-10-06,West,Australia,Paper,Office Supplies,Henry,45,675.0,270.0,405.0
+2025-10-07,North,USA,Binder,Office Supplies,Bob,110,1320.0,550.0,770.0
+2025-10-07,South,Brazil,Paper,Office Supplies,Carlos,30,450.0,180.0,270.0
+2025-10-07,West,Australia,Smartphone,Electronics,Grace,4,3200.0,1800.0,1400.0
+2025-10-08,North,Canada,Paper,Office Supplies,Bob,118,1770.0,708.0,1062.0
+2025-10-08,South,Brazil,Binder,Office Supplies,Diana,36,432.0,180.0,252.0
+2025-10-08,West,Australia,Bookshelf,Furniture,Henry,3,600.0,330.0,270.0
+2025-10-09,West,Japan,Pens,Office Supplies,Henry,12,60.0,24.0,36.0
+2025-10-09,South,Mexico,Laptop,Electronics,Carlos,2,2400.0,1400.0,1000.0
+2025-10-10,South,Brazil,Smartphone,Electronics,Diana,6,4800.0,2700.0,2100.0
+2025-10-10,West,Japan,Chair,Furniture,Henry,1,150.0,80.0,70.0
+2025-10-10,West,Japan,Pens,Office Supplies,Henry,14,70.0,28.0,42.0
+2025-10-11,North,Canada,Bookshelf,Furniture,Bob,7,1400.0,770.0,630.0
+2025-10-11,South,Brazil,Smartphone,Electronics,Diana,3,2400.0,1350.0,1050.0
+2025-10-11,South,Mexico,Laptop,Electronics,Diana,6,7200.0,4200.0,3000.0
+2025-10-12,West,Japan,Desk,Furniture,Grace,2,700.0,400.0,300.0
+2025-10-12,West,Japan,Laptop,Electronics,Henry,3,3600.0,2100.0,1500.0
+2025-10-12,East,Germany,Smartphone,Electronics,Emily,6,4800.0,2700.0,2100.0
+2025-10-13,South,Mexico,Desk,Furniture,Diana,1,350.0,200.0,150.0
+2025-10-13,South,Mexico,Desk,Furniture,Diana,4,1400.0,800.0,600.0
+2025-10-14,East,France,Chair,Furniture,Frank,3,450.0,240.0,210.0
+2025-10-14,North,Canada,Smartphone,Electronics,Alice,4,3200.0,1800.0,1400.0
+2025-10-14,South,Brazil,Laptop,Electronics,Diana,1,1200.0,700.0,500.0
+2025-10-15,East,Germany,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-10-15,East,UK,Bookshelf,Furniture,Frank,1,200.0,110.0,90.0
+2025-10-15,North,USA,Pens,Office Supplies,Bob,99,495.0,198.0,297.0
+2025-10-16,North,Canada,Bookshelf,Furniture,Alice,11,2200.0,1210.0,990.0
+2025-10-16,West,Japan,Paper,Office Supplies,Grace,89,1335.0,534.0,801.0
+2025-10-16,West,Australia,Smartphone,Electronics,Henry,5,4000.0,2250.0,1750.0
+2025-10-17,North,Canada,Bookshelf,Furniture,Alice,4,800.0,440.0,360.0
+2025-10-17,North,USA,Laptop,Electronics,Alice,19,22800.0,13300.0,9500.0
+2025-10-18,West,Australia,Smartphone,Electronics,Grace,9,7200.0,4050.0,3150.0
+2025-10-18,West,Australia,Tablet,Electronics,Henry,2,800.0,440.0,360.0
+2025-10-18,North,Canada,Bookshelf,Furniture,Bob,5,1000.0,550.0,450.0
+2025-10-19,West,Australia,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-10-19,South,Mexico,Tablet,Electronics,Diana,1,400.0,220.0,180.0
+2025-10-19,West,Japan,Chair,Furniture,Grace,2,300.0,160.0,140.0
+2025-10-20,East,France,Smartphone,Electronics,Frank,4,3200.0,1800.0,1400.0
+2025-10-20,East,Germany,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-10-20,East,France,Smartphone,Electronics,Emily,4,3200.0,1800.0,1400.0
+2025-10-21,West,Japan,Bookshelf,Furniture,Grace,4,800.0,440.0,360.0
+2025-10-21,East,France,Binder,Office Supplies,Frank,59,708.0,295.0,413.0
+2025-10-22,West,Japan,Bookshelf,Furniture,Grace,2,400.0,220.0,180.0
+2025-10-22,North,Canada,Smartphone,Electronics,Bob,12,9600.0,5400.0,4200.0
+2025-10-22,East,Germany,Binder,Office Supplies,Frank,50,600.0,250.0,350.0
+2025-10-23,East,UK,Laptop,Electronics,Frank,5,6000.0,3500.0,2500.0
+2025-10-23,East,Germany,Binder,Office Supplies,Frank,51,612.0,255.0,357.0
+2025-10-23,North,Canada,Binder,Office Supplies,Bob,110,1320.0,550.0,770.0
+2025-10-24,East,France,Tablet,Electronics,Frank,4,1600.0,880.0,720.0
+2025-10-24,North,USA,Bookshelf,Furniture,Alice,4,800.0,440.0,360.0
+2025-10-24,North,USA,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-10-25,South,Brazil,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-10-25,West,Japan,Laptop,Electronics,Grace,7,8400.0,4900.0,3500.0
+2025-10-26,East,France,Bookshelf,Furniture,Emily,4,800.0,440.0,360.0
+2025-10-26,West,Japan,Tablet,Electronics,Henry,1,400.0,220.0,180.0
+2025-10-26,South,Brazil,Desk,Furniture,Carlos,5,1750.0,1000.0,750.0
+2025-10-27,West,Australia,Laptop,Electronics,Henry,1,1200.0,700.0,500.0
+2025-10-27,West,Japan,Binder,Office Supplies,Henry,23,276.0,115.0,161.0
+2025-10-27,East,Germany,Tablet,Electronics,Frank,5,2000.0,1100.0,900.0
+2025-10-28,East,Germany,Tablet,Electronics,Emily,10,4000.0,2200.0,1800.0
+2025-10-28,East,France,Smartphone,Electronics,Emily,8,6400.0,3600.0,2800.0
+2025-10-28,South,Brazil,Desk,Furniture,Carlos,2,700.0,400.0,300.0
+2025-10-29,East,UK,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-10-29,South,Mexico,Laptop,Electronics,Diana,3,3600.0,2100.0,1500.0
+2025-10-30,North,USA,Binder,Office Supplies,Bob,73,876.0,365.0,511.0
+2025-10-30,East,UK,Bookshelf,Furniture,Emily,6,1200.0,660.0,540.0
+2025-10-30,South,Brazil,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-10-31,West,Japan,Smartphone,Electronics,Grace,11,8800.0,4950.0,3850.0
+2025-10-31,East,France,Tablet,Electronics,Emily,8,3200.0,1760.0,1440.0
+2025-10-31,South,Brazil,Laptop,Electronics,Carlos,2,2400.0,1400.0,1000.0
+2025-11-01,South,Brazil,Tablet,Electronics,Carlos,9,3600.0,1980.0,1620.0
+2025-11-01,West,Japan,Chair,Furniture,Grace,4,600.0,320.0,280.0
+2025-11-01,West,Japan,Paper,Office Supplies,Henry,52,780.0,312.0,468.0
+2025-11-02,South,Brazil,Chair,Furniture,Carlos,2,300.0,160.0,140.0
+2025-11-02,South,Mexico,Smartphone,Electronics,Diana,7,5600.0,3150.0,2450.0
+2025-11-03,East,Germany,Binder,Office Supplies,Frank,51,612.0,255.0,357.0
+2025-11-03,South,Brazil,Binder,Office Supplies,Diana,20,240.0,100.0,140.0
+2025-11-03,East,France,Laptop,Electronics,Frank,3,3600.0,2100.0,1500.0
+2025-11-04,West,Japan,Smartphone,Electronics,Henry,5,4000.0,2250.0,1750.0
+2025-11-04,North,USA,Desk,Furniture,Alice,8,2800.0,1600.0,1200.0
+2025-11-04,West,Australia,Pens,Office Supplies,Grace,56,280.0,112.0,168.0
+2025-11-05,East,UK,Bookshelf,Furniture,Frank,4,800.0,440.0,360.0
+2025-11-05,East,France,Bookshelf,Furniture,Emily,4,800.0,440.0,360.0
+2025-11-05,West,Japan,Binder,Office Supplies,Henry,43,516.0,215.0,301.0
+2025-11-06,North,Canada,Chair,Furniture,Alice,11,1650.0,880.0,770.0
+2025-11-06,East,Germany,Smartphone,Electronics,Emily,2,1600.0,900.0,700.0
+2025-11-07,North,USA,Desk,Furniture,Alice,8,2800.0,1600.0,1200.0
+2025-11-07,East,UK,Binder,Office Supplies,Frank,30,360.0,150.0,210.0
+2025-11-07,West,Australia,Bookshelf,Furniture,Grace,4,800.0,440.0,360.0
+2025-11-08,West,Australia,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-11-08,South,Mexico,Tablet,Electronics,Diana,7,2800.0,1540.0,1260.0
+2025-11-08,East,Germany,Desk,Furniture,Emily,2,700.0,400.0,300.0
+2025-11-09,West,Japan,Laptop,Electronics,Grace,9,10800.0,6300.0,4500.0
+2025-11-09,North,USA,Laptop,Electronics,Alice,8,9600.0,5600.0,4000.0
+2025-11-09,South,Mexico,Chair,Furniture,Carlos,5,750.0,400.0,350.0
+2025-11-10,West,Australia,Paper,Office Supplies,Grace,41,615.0,246.0,369.0
+2025-11-10,South,Brazil,Smartphone,Electronics,Carlos,5,4000.0,2250.0,1750.0
+2025-11-11,North,Canada,Smartphone,Electronics,Bob,2,1600.0,900.0,700.0
+2025-11-11,East,Germany,Pens,Office Supplies,Emily,60,300.0,120.0,180.0
+2025-11-11,West,Japan,Paper,Office Supplies,Grace,22,330.0,132.0,198.0
+2025-11-12,South,Mexico,Desk,Furniture,Diana,1,350.0,200.0,150.0
+2025-11-12,East,Germany,Chair,Furniture,Frank,4,600.0,320.0,280.0
+2025-11-12,North,Canada,Chair,Furniture,Bob,2,300.0,160.0,140.0
+2025-11-13,South,Mexico,Pens,Office Supplies,Diana,35,175.0,70.0,105.0
+2025-11-13,East,France,Binder,Office Supplies,Frank,54,648.0,270.0,378.0
+2025-11-13,North,USA,Desk,Furniture,Alice,11,3850.0,2200.0,1650.0
+2025-11-14,West,Japan,Desk,Furniture,Grace,7,2450.0,1400.0,1050.0
+2025-11-14,West,Japan,Desk,Furniture,Grace,7,2450.0,1400.0,1050.0
+2025-11-15,West,Japan,Laptop,Electronics,Henry,5,6000.0,3500.0,2500.0
+2025-11-15,West,Australia,Binder,Office Supplies,Grace,46,552.0,230.0,322.0
+2025-11-15,South,Brazil,Paper,Office Supplies,Diana,22,330.0,132.0,198.0
+2025-11-16,North,USA,Bookshelf,Furniture,Bob,7,1400.0,770.0,630.0
+2025-11-16,South,Brazil,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-11-16,West,Australia,Tablet,Electronics,Henry,6,2400.0,1320.0,1080.0
+2025-11-17,South,Brazil,Smartphone,Electronics,Diana,7,5600.0,3150.0,2450.0
+2025-11-17,South,Mexico,Desk,Furniture,Carlos,5,1750.0,1000.0,750.0
+2025-11-18,West,Japan,Laptop,Electronics,Henry,6,7200.0,4200.0,3000.0
+2025-11-18,North,USA,Smartphone,Electronics,Alice,19,15200.0,8550.0,6650.0
+2025-11-18,West,Japan,Paper,Office Supplies,Henry,17,255.0,102.0,153.0
+2025-11-19,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-11-19,North,USA,Bookshelf,Furniture,Bob,2,400.0,220.0,180.0
+2025-11-19,West,Australia,Paper,Office Supplies,Henry,14,210.0,84.0,126.0
+2025-11-20,North,Canada,Laptop,Electronics,Bob,5,6000.0,3500.0,2500.0
+2025-11-20,South,Mexico,Laptop,Electronics,Diana,6,7200.0,4200.0,3000.0
+2025-11-20,East,Germany,Pens,Office Supplies,Emily,72,360.0,144.0,216.0
+2025-11-21,North,Canada,Pens,Office Supplies,Alice,61,305.0,122.0,183.0
+2025-11-21,North,USA,Pens,Office Supplies,Bob,78,390.0,156.0,234.0
+2025-11-22,South,Brazil,Binder,Office Supplies,Carlos,30,360.0,150.0,210.0
+2025-11-22,South,Mexico,Binder,Office Supplies,Carlos,20,240.0,100.0,140.0
+2025-11-22,North,Canada,Laptop,Electronics,Bob,5,6000.0,3500.0,2500.0
+2025-11-23,South,Mexico,Tablet,Electronics,Diana,7,2800.0,1540.0,1260.0
+2025-11-23,South,Brazil,Desk,Furniture,Diana,1,350.0,200.0,150.0
+2025-11-23,North,Canada,Desk,Furniture,Bob,2,700.0,400.0,300.0
+2025-11-24,North,USA,Bookshelf,Furniture,Alice,11,2200.0,1210.0,990.0
+2025-11-24,East,Germany,Smartphone,Electronics,Frank,3,2400.0,1350.0,1050.0
+2025-11-24,South,Mexico,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-11-25,West,Japan,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-11-25,East,France,Paper,Office Supplies,Frank,47,705.0,282.0,423.0
+2025-11-26,East,Germany,Paper,Office Supplies,Emily,43,645.0,258.0,387.0
+2025-11-26,South,Brazil,Pens,Office Supplies,Carlos,34,170.0,68.0,102.0
+2025-11-26,East,Germany,Binder,Office Supplies,Frank,13,156.0,65.0,91.0
+2025-11-27,North,USA,Binder,Office Supplies,Bob,115,1380.0,575.0,805.0
+2025-11-27,South,Brazil,Smartphone,Electronics,Diana,7,5600.0,3150.0,2450.0
+2025-11-27,South,Brazil,Chair,Furniture,Diana,3,450.0,240.0,210.0
+2025-11-28,North,Canada,Pens,Office Supplies,Alice,50,250.0,100.0,150.0
+2025-11-28,South,Brazil,Bookshelf,Furniture,Carlos,4,800.0,440.0,360.0
+2025-11-28,West,Japan,Smartphone,Electronics,Henry,5,4000.0,2250.0,1750.0
+2025-11-29,South,Mexico,Chair,Furniture,Carlos,2,300.0,160.0,140.0
+2025-11-29,North,Canada,Tablet,Electronics,Bob,9,3600.0,1980.0,1620.0
+2025-11-30,North,Canada,Pens,Office Supplies,Bob,94,470.0,188.0,282.0
+2025-11-30,North,Canada,Chair,Furniture,Alice,8,1200.0,640.0,560.0
+2025-11-30,East,UK,Tablet,Electronics,Emily,4,1600.0,880.0,720.0
+2025-12-01,West,Japan,Smartphone,Electronics,Henry,3,2400.0,1350.0,1050.0
+2025-12-01,East,UK,Pens,Office Supplies,Frank,43,215.0,86.0,129.0
+2025-12-01,East,France,Desk,Furniture,Emily,6,2100.0,1200.0,900.0
+2025-12-02,South,Mexico,Chair,Furniture,Carlos,2,300.0,160.0,140.0
+2025-12-02,East,France,Pens,Office Supplies,Emily,85,425.0,170.0,255.0
+2025-12-02,East,UK,Tablet,Electronics,Emily,6,2400.0,1320.0,1080.0
+2025-12-03,South,Brazil,Chair,Furniture,Diana,1,150.0,80.0,70.0
+2025-12-03,West,Australia,Bookshelf,Furniture,Henry,2,400.0,220.0,180.0
+2025-12-04,West,Japan,Paper,Office Supplies,Grace,78,1170.0,468.0,702.0
+2025-12-04,North,USA,Chair,Furniture,Alice,4,600.0,320.0,280.0
+2025-12-04,North,Canada,Pens,Office Supplies,Alice,99,495.0,198.0,297.0
+2025-12-05,North,Canada,Laptop,Electronics,Alice,11,13200.0,7700.0,5500.0
+2025-12-05,West,Japan,Paper,Office Supplies,Grace,43,645.0,258.0,387.0
+2025-12-05,East,France,Desk,Furniture,Emily,2,700.0,400.0,300.0
+2025-12-06,North,Canada,Chair,Furniture,Alice,11,1650.0,880.0,770.0
+2025-12-06,South,Brazil,Pens,Office Supplies,Carlos,89,445.0,178.0,267.0
+2025-12-06,North,USA,Desk,Furniture,Bob,5,1750.0,1000.0,750.0
+2025-12-07,South,Mexico,Pens,Office Supplies,Carlos,68,340.0,136.0,204.0
+2025-12-07,East,UK,Tablet,Electronics,Frank,4,1600.0,880.0,720.0
+2025-12-08,South,Mexico,Tablet,Electronics,Carlos,4,1600.0,880.0,720.0
+2025-12-08,South,Brazil,Tablet,Electronics,Carlos,7,2800.0,1540.0,1260.0
+2025-12-08,South,Brazil,Pens,Office Supplies,Carlos,21,105.0,42.0,63.0
+2025-12-09,West,Japan,Pens,Office Supplies,Henry,31,155.0,62.0,93.0
+2025-12-09,South,Brazil,Smartphone,Electronics,Diana,1,800.0,450.0,350.0
+2025-12-09,West,Japan,Paper,Office Supplies,Henry,46,690.0,276.0,414.0
+2025-12-10,South,Mexico,Bookshelf,Furniture,Diana,1,200.0,110.0,90.0
+2025-12-10,South,Brazil,Pens,Office Supplies,Carlos,59,295.0,118.0,177.0
+2025-12-10,North,Canada,Smartphone,Electronics,Bob,9,7200.0,4050.0,3150.0
+2025-12-11,West,Australia,Binder,Office Supplies,Grace,82,984.0,410.0,574.0
+2025-12-11,West,Australia,Desk,Furniture,Henry,3,1050.0,600.0,450.0
+2025-12-12,East,Germany,Paper,Office Supplies,Frank,45,675.0,270.0,405.0
+2025-12-12,South,Brazil,Pens,Office Supplies,Carlos,59,295.0,118.0,177.0
+2025-12-12,South,Brazil,Laptop,Electronics,Diana,7,8400.0,4900.0,3500.0
+2025-12-13,South,Mexico,Paper,Office Supplies,Diana,54,810.0,324.0,486.0
+2025-12-13,East,UK,Chair,Furniture,Emily,6,900.0,480.0,420.0
+2025-12-13,East,France,Chair,Furniture,Emily,4,600.0,320.0,280.0
+2025-12-14,North,USA,Pens,Office Supplies,Bob,28,140.0,56.0,84.0
+2025-12-14,West,Australia,Bookshelf,Furniture,Grace,2,400.0,220.0,180.0
+2025-12-14,North,Canada,Desk,Furniture,Bob,5,1750.0,1000.0,750.0
+2025-12-15,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-12-15,West,Australia,Desk,Furniture,Henry,1,350.0,200.0,150.0
+2025-12-16,East,UK,Paper,Office Supplies,Emily,39,585.0,234.0,351.0
+2025-12-16,North,Canada,Tablet,Electronics,Alice,19,7600.0,4180.0,3420.0
+2025-12-16,South,Brazil,Laptop,Electronics,Carlos,4,4800.0,2800.0,2000.0
+2025-12-17,East,France,Tablet,Electronics,Emily,4,1600.0,880.0,720.0
+2025-12-17,North,USA,Tablet,Electronics,Bob,9,3600.0,1980.0,1620.0
+2025-12-17,South,Mexico,Paper,Office Supplies,Diana,61,915.0,366.0,549.0
+2025-12-18,North,Canada,Paper,Office Supplies,Alice,157,2355.0,942.0,1413.0
+2025-12-18,East,Germany,Pens,Office Supplies,Frank,65,325.0,130.0,195.0
+2025-12-18,East,Germany,Laptop,Electronics,Frank,3,3600.0,2100.0,1500.0
+2025-12-19,South,Mexico,Desk,Furniture,Diana,3,1050.0,600.0,450.0
+2025-12-19,East,UK,Pens,Office Supplies,Emily,31,155.0,62.0,93.0
+2025-12-20,South,Mexico,Smartphone,Electronics,Diana,1,800.0,450.0,350.0
+2025-12-20,North,Canada,Binder,Office Supplies,Bob,89,1068.0,445.0,623.0
+2025-12-20,North,Canada,Paper,Office Supplies,Bob,68,1020.0,408.0,612.0
+2025-12-21,East,Germany,Pens,Office Supplies,Frank,46,230.0,92.0,138.0
+2025-12-21,South,Mexico,Paper,Office Supplies,Diana,28,420.0,168.0,252.0
+2025-12-21,East,UK,Desk,Furniture,Frank,3,1050.0,600.0,450.0
+2025-12-22,South,Brazil,Bookshelf,Furniture,Diana,3,600.0,330.0,270.0
+2025-12-22,East,Germany,Laptop,Electronics,Frank,1,1200.0,700.0,500.0
+2025-12-22,East,France,Binder,Office Supplies,Emily,60,720.0,300.0,420.0
+2025-12-23,West,Australia,Smartphone,Electronics,Henry,1,800.0,450.0,350.0
+2025-12-23,East,France,Laptop,Electronics,Emily,8,9600.0,5600.0,4000.0
+2025-12-24,West,Australia,Bookshelf,Furniture,Henry,3,600.0,330.0,270.0
+2025-12-24,West,Japan,Bookshelf,Furniture,Grace,4,800.0,440.0,360.0
+2025-12-24,South,Brazil,Paper,Office Supplies,Diana,53,795.0,318.0,477.0
+2025-12-25,East,France,Laptop,Electronics,Emily,8,9600.0,5600.0,4000.0
+2025-12-25,East,UK,Smartphone,Electronics,Frank,1,800.0,450.0,350.0
+2025-12-25,East,UK,Binder,Office Supplies,Emily,68,816.0,340.0,476.0
+2025-12-26,North,USA,Paper,Office Supplies,Bob,35,525.0,210.0,315.0
+2025-12-26,West,Australia,Smartphone,Electronics,Grace,9,7200.0,4050.0,3150.0
+2025-12-26,South,Mexico,Smartphone,Electronics,Diana,7,5600.0,3150.0,2450.0
+2025-12-27,North,Canada,Tablet,Electronics,Alice,8,3200.0,1760.0,1440.0
+2025-12-27,West,Australia,Binder,Office Supplies,Henry,53,636.0,265.0,371.0
+2025-12-28,West,Australia,Tablet,Electronics,Henry,3,1200.0,660.0,540.0
+2025-12-28,South,Brazil,Laptop,Electronics,Diana,7,8400.0,4900.0,3500.0
+2025-12-28,West,Japan,Binder,Office Supplies,Henry,19,228.0,95.0,133.0
+2025-12-29,East,UK,Pens,Office Supplies,Emily,29,145.0,58.0,87.0
+2025-12-29,East,UK,Binder,Office Supplies,Frank,17,204.0,85.0,119.0
+2025-12-29,West,Japan,Desk,Furniture,Grace,4,1400.0,800.0,600.0
+2025-12-30,West,Australia,Desk,Furniture,Grace,2,700.0,400.0,300.0
+2025-12-30,South,Mexico,Paper,Office Supplies,Carlos,66,990.0,396.0,594.0
+2025-12-31,East,France,Pens,Office Supplies,Emily,85,425.0,170.0,255.0

@@ -1,0 +1,33 @@
+# Git
+.git
+.gitignore
+
+# Python virtual environments & bytecode caches
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+
+# Environment variables & secret files (CRITICAL: NEVER INCLDUE IN IMAGE)
+.env
+.env*
+.streamlit/secrets.toml
+.streamlit/secrets.toml.example
+
+# IDE & OS metadata
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Build, test, coverage & temporary outputs
+dist
+build
+coverage
+htmlcov
+.coverage
+*.log
+scratch/

@@ -1,0 +1,82 @@
+[
+    {
+        "id": "Q01",
+        "question": "What is the total revenue?",
+        "category": "Total aggregation",
+        "reference_function": "reference_total_revenue",
+        "result_type": "scalar",
+        "comparison": "numeric"
+    },
+    {
+        "id": "Q02",
+        "question": "Which region generated the most revenue?",
+        "category": "Grouped aggregation",
+        "reference_function": "reference_top_region",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q03",
+        "question": "Which product generated the highest total profit?",
+        "category": "Ranking",
+        "reference_function": "reference_top_product_profit",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q04",
+        "question": "What is the average revenue per transaction?",
+        "category": "Average",
+        "reference_function": "reference_average_revenue",
+        "result_type": "scalar",
+        "comparison": "numeric"
+    },
+    {
+        "id": "Q05",
+        "question": "Which salesperson generated the most profit?",
+        "category": "Profit calculation",
+        "reference_function": "reference_top_salesperson_profit",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q06",
+        "question": "What was the monthly revenue trend?",
+        "category": "Time-series aggregation",
+        "reference_function": "reference_monthly_revenue_trend",
+        "result_type": "Series",
+        "comparison": "time_series"
+    },
+    {
+        "id": "Q07",
+        "question": "Which quarter had the highest revenue?",
+        "category": "Quarter comparison",
+        "reference_function": "reference_top_quarter",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q08",
+        "question": "Which region grew fastest between the latest two quarters?",
+        "category": "Growth calculation",
+        "reference_function": "reference_fastest_growing_region",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q09",
+        "question": "Which region sold the most units?",
+        "category": "Top performer",
+        "reference_function": "reference_top_region_units",
+        "result_type": "scalar",
+        "comparison": "string"
+    },
+    {
+        "id": "Q10",
+        "question": "Which product had the highest profit margin?",
+        "category": "Derived metric",
+        "reference_function": "reference_highest_profit_margin",
+        "result_type": "scalar",
+        "comparison": "string"
+    }
+]

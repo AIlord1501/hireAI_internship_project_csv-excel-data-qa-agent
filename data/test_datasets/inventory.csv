@@ -1,0 +1,31 @@
+product,category,units_in_stock,unit_price,warehouse
+Screws,Components,15,5.0,WH-Alpha
+Resistors,Devices,20,8.5,WH-Beta
+Capacitors,Accessories,25,12.0,WH-Gamma
+Sensors,Components,30,15.5,WH-Alpha
+LEDs,Devices,35,19.0,WH-Beta
+Microcontrollers,Accessories,40,22.5,WH-Gamma
+Transistors,Components,45,26.0,WH-Alpha
+Diodes,Devices,50,29.5,WH-Beta
+Cables,Accessories,55,33.0,WH-Gamma
+Keyboards,Components,60,36.5,WH-Alpha
+Mice,Devices,65,40.0,WH-Beta
+Monitors,Accessories,70,43.5,WH-Gamma
+Cases,Components,75,47.0,WH-Alpha
+Fans,Devices,80,50.5,WH-Beta
+Batteries,Accessories,85,54.0,WH-Gamma
+Chargers,Components,90,57.5,WH-Alpha
+Heatsinks,Devices,95,61.0,WH-Beta
+Terminals,Accessories,100,64.5,WH-Gamma
+Jumper Wires,Components,105,68.0,WH-Alpha
+Relays,Devices,110,71.5,WH-Beta
+Solder,Accessories,115,75.0,WH-Gamma
+Flux,Components,120,78.5,WH-Alpha
+Multimeters,Devices,125,82.0,WH-Beta
+Probes,Accessories,130,85.5,WH-Gamma
+Oscilloscopes,Components,135,89.0,WH-Alpha
+Soldering Irons,Devices,140,92.5,WH-Beta
+Glue Guns,Accessories,145,96.0,WH-Gamma
+Tape,Components,150,99.5,WH-Alpha
+Breadboards,Devices,155,103.0,WH-Beta
+Pliers,Accessories,160,106.5,WH-Gamma

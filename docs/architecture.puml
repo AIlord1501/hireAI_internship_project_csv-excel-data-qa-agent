@@ -1,0 +1,62 @@
+@startuml CSV_Excel_Data_QA_Agent_Architecture
+
+title CSV / Excel Data Q&A Agent - Component & Data Flow Architecture
+
+skinparam componentStyle uml2
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI", Arial, sans-serif
+skinparam defaultFontSize 12
+
+actor "User" as User #E0E7FF
+
+package "Presentation & UI Layer" {
+    component [Streamlit UI\n(app.py)] as UI #EEF2FF
+    component [Evidence Layer\n(components.py)] as Evidence #EEF2FF
+    component [Visualization Engine\n(charts.py)] as Visualization #EEF2FF
+}
+
+package "Data Ingestion & Profiling" {
+    component [Data Loader\n(loader.py)] as DataLoader #F0FDF4
+    component [Dataset Profiler\n(profiler.py)] as DataProfiler #F0FDF4
+}
+
+package "Agent Core (Planning & Reasoning)" {
+    component [LLM Planner\n(planner.py)] as Planner #FEF3C7
+    component [Answer Generator\n(answer_generator.py)] as AnswerGen #FEF3C7
+}
+
+package "Execution Sandbox & Normalization" {
+    component [Code Validator\n(validator.py)] as CodeValidator #FEE2E2
+    component [Pandas Executor\n(executor.py)] as Executor #FEE2E2
+    component [Result Normalizer\n(normalizer.py)] as Normalizer #FEE2E2
+}
+
+' Data Flow Arrows and Artifacts
+
+User --> UI : 1. Uploads CSV / XLSX & Asks Question
+UI --> DataLoader : Passes raw file bytes (CSV/XLSX)
+DataLoader --> UI : Returns pd.DataFrame
+UI --> DataProfiler : Profiles DataFrame
+DataProfiler --> UI : Returns DatasetProfile
+
+UI --> Planner : 2. Dispatches question + DatasetProfile
+Planner --> CodeValidator : Generates AnalysisPlan with Pandas code
+CodeValidator --> Executor : Validated AST code + DataFrame
+Executor --> Normalizer : Produces raw ExecutionResult
+Normalizer --> AnswerGen : Standardized NormalizedResult
+
+AnswerGen --> UI : 3. Grounds & constructs AnswerResult
+UI --> Visualization : Renders Chart from AnalysisPlan + NormalizedResult
+UI --> Evidence : Displays Computation Evidence & Anti-Hallucination Note
+UI --> User : 4. Presents Answer, Calculation, Data, Chart, and Code
+
+note right of Planner
+  <b>Artifacts Flow:</b>
+  - <b>CSV/XLSX:</b> Raw uploaded file
+  - <b>DataFrame:</b> In-memory tabular pandas structure
+  - <b>AnalysisPlan:</b> Intent, columns, generated code
+  - <b>ExecutionResult:</b> Sandboxed calculation output & time
+  - <b>AnswerResult:</b> Verified answer, summary, table, code
+end note
+
+@enduml

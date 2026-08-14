@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Test caches
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db

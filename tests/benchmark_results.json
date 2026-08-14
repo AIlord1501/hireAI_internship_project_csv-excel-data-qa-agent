@@ -1,0 +1,129 @@
+{
+    "computation_accuracy": 100.0,
+    "answer_accuracy": 100.0,
+    "grounding_accuracy": 100.0,
+    "evidence_completeness": 100.0,
+    "avg_latency": 4.969895749999999,
+    "results": [
+        {
+            "id": "Q01",
+            "question": "What is the total revenue?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "5.23s"
+        },
+        {
+            "id": "Q02",
+            "question": "Which region generated the most revenue?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.80s"
+        },
+        {
+            "id": "Q03",
+            "question": "Which product generated the highest total profit?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.51s"
+        },
+        {
+            "id": "Q04",
+            "question": "What is the average revenue per transaction?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.56s"
+        },
+        {
+            "id": "Q05",
+            "question": "Which salesperson generated the most profit?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.84s"
+        },
+        {
+            "id": "Q06",
+            "question": "What was the monthly revenue trend?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "5.61s"
+        },
+        {
+            "id": "Q07",
+            "question": "Which quarter had the highest revenue?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.80s"
+        },
+        {
+            "id": "Q08",
+            "question": "Which region grew fastest between the latest two quarters?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "5.45s"
+        },
+        {
+            "id": "Q09",
+            "question": "Which region sold the most units?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "4.65s"
+        },
+        {
+            "id": "Q10",
+            "question": "Which product had the highest profit margin?",
+            "planner": "PASS",
+            "validation": "PASS",
+            "execution": "PASS",
+            "result": "PASS",
+            "answer": "PASS",
+            "grounding": "PASS",
+            "evidence": "PASS",
+            "time": "5.25s"
+        }
+    ]
+}

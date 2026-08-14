@@ -1,0 +1,31 @@
+transaction_id,city,quantity,unit_cost,discount
+TX9001,New York,3,14.5,0.07
+TX9002,London,4,17.0,0.09
+TX9003,Tokyo,5,19.5,0.11
+TX9004,Paris,6,22.0,0.05
+TX9005,Berlin,7,24.5,0.07
+TX9006,New York,8,27.0,0.09
+TX9007,London,9,29.5,0.11
+TX9008,Tokyo,10,32.0,0.05
+TX9009,Paris,11,34.5,0.07
+TX9010,Berlin,2,37.0,0.09
+TX9011,New York,3,39.5,0.11
+TX9012,London,4,42.0,0.05
+TX9013,Tokyo,5,44.5,0.07
+TX9014,Paris,6,47.0,0.09
+TX9015,Berlin,7,49.5,0.11
+TX9016,New York,8,52.0,0.05
+TX9017,London,9,54.5,0.07
+TX9018,Tokyo,10,57.0,0.09
+TX9019,Paris,11,59.5,0.11
+TX9020,Berlin,2,62.0,0.05
+TX9021,New York,3,64.5,0.07
+TX9022,London,4,67.0,0.09
+TX9023,Tokyo,5,69.5,0.11
+TX9024,Paris,6,72.0,0.05
+TX9025,Berlin,7,74.5,0.07
+TX9026,New York,8,77.0,0.09
+TX9027,London,9,79.5,0.11
+TX9028,Tokyo,10,82.0,0.05
+TX9029,Paris,11,84.5,0.07
+TX9030,Berlin,2,87.0,0.09
